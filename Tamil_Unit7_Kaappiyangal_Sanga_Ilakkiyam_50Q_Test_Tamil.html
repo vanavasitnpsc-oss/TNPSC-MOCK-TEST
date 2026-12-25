@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamil_Unit7_Kaappiyangal_Sanga_Ilakkiyam_50Q_Test_Tamil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pri:#0b5d4b;--pri2:#e7f3ef;--ok:#1a7f37;--bad:#c62828;--na:#8a6d00;--bg:#f6f7f5;--card:#fff;--ink:#1d2421;--mut:#5d6a65;--bd:#d9dfdc}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Noto Sans Tamil','Latha','Nirmala UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;padding-bottom:56px}
+.wrap{max-width:860px;margin:0 auto;padding:12px}
+h1{font-size:1.25rem;margin:.2rem 0 .4rem;color:var(--pri)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:12px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+label{display:block;font-weight:600;margin:.6rem 0 .2rem}
+input[type=text],input[type=tel]{width:100%;padding:12px;font-size:1rem;border:1px solid var(--bd);border-radius:8px;font-family:inherit}
+button{font-family:inherit;font-size:.95rem;border:0;border-radius:8px;padding:10px 14px;cursor:pointer;background:var(--pri);color:#fff;touch-action:manipulation}
+button.sec{background:#fff;color:var(--pri);border:1px solid var(--pri)}
+button.warn{background:var(--bad)}
+button:disabled{opacity:.45;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.muted{color:var(--mut);font-size:.9rem}
+.err{color:var(--bad);font-size:.9rem;min-height:1.2em}
+.hide{display:none!important}
+/* test header */
+.bar{position:sticky;top:0;z-index:5;background:var(--pri);color:#fff;padding:8px 12px}
+.bar .in{max-width:860px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.pill{background:rgba(255,255,255,.15);border-radius:20px;padding:3px 10px;font-size:.9rem;white-space:nowrap}
+.pill.low{background:#ffcdd2;color:#7f0000;font-weight:700}
+.qno{font-weight:700;color:var(--pri);margin-bottom:6px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.qtext{white-space:pre-line;font-weight:600}
+.lines{margin:.5rem 0;padding-left:.2rem}
+.lines div{margin:.15rem 0}
+table.mt{border-collapse:collapse;width:100%;margin:.5rem 0;font-size:.95rem}
+table.mt th,table.mt td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}
+table.mt th{background:var(--pri2)}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:#fff;color:var(--ink);border:1.5px solid var(--bd);border-radius:10px;padding:11px 12px;margin:8px 0;font-size:1rem;line-height:1.5}
+.opt b{min-width:1.8em;color:var(--pri)}
+.opt.sel{border-color:var(--pri);background:var(--pri2)}
+.opt.right{border-color:var(--ok);background:#e6f4ea}
+.opt.wrong{border-color:var(--bad);background:#fdecea}
+.nav{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap;margin-top:10px}
+.nav button{flex:1;min-width:90px}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px;margin-top:8px}
+.pal button{padding:7px 0;font-size:.85rem;background:#fff;color:var(--ink);border:1px solid var(--bd)}
+.pal button.ans{background:var(--pri);color:#fff;border-color:var(--pri)}
+.pal button.cur{outline:3px solid #f9a825}
+.pal button.r{background:var(--ok);color:#fff}.pal button.w{background:var(--bad);color:#fff}.pal button.u{background:#fff3c4}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.stat{border-radius:10px;padding:10px;text-align:center;background:var(--pri2)}
+.stat{min-width:0}.stat div+div{font-size:.85rem;overflow-wrap:anywhere}.stat .n{font-size:1.5rem;font-weight:700}
+.stat.ok{background:#e6f4ea;color:var(--ok)}.stat.bad{background:#fdecea;color:var(--bad)}.stat.na{background:#fff8e1;color:var(--na)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tabs button{background:#fff;color:var(--pri);border:1px solid var(--pri);padding:7px 12px}
+.tabs button.on{background:var(--pri);color:#fff}
+.tag{font-size:.8rem;border-radius:12px;padding:2px 8px;font-weight:600}
+.tag.r{background:#e6f4ea;color:var(--ok)}.tag.w{background:#fdecea;color:var(--bad)}.tag.u{background:#fff8e1;color:var(--na)}
+.exp{background:#f3f7ff;border-left:4px solid #3f6fd8;padding:8px 10px;border-radius:6px;margin-top:8px;font-size:.93rem}
+.hist{width:100%;table-layout:fixed;overflow-wrap:anywhere;border-collapse:collapse;font-size:.9rem}
+.hist td,.hist th{border-bottom:1px solid var(--bd);padding:6px;text-align:left}
+footer.ft{position:fixed;bottom:0;left:0;right:0;background:#0b3d32;color:#fff;text-align:center;font-size:.85rem;padding:7px 6px;z-index:9}
+.printhead,.pf{display:none}
+@media (max-width:520px){body{font-size:15px}.card{padding:12px}.opt{padding:10px}}
+@media print{
+  body{background:#fff;padding:0;font-size:11.5pt}
+  .bar,.noprint,.nav,.pal,.tabs,button{display:none!important}
+  .card{box-shadow:none;border:1px solid #bbb;break-inside:avoid;page-break-inside:avoid;margin:6px 0;padding:8px}
+  .printhead{display:block}
+  footer.ft{display:none}
+  #vRes{display:table;width:100%;max-width:none;padding:0}
+  #vRes .pf{display:table-footer-group;break-inside:avoid}
+  .pf div{border-top:1px solid #999;text-align:center;font-size:9pt;padding-top:4px;margin-top:6px}
+  .opt{border:1px solid #bbb;padding:4px 8px;margin:4px 0;display:flex}
+  @page{margin:12mm 10mm 16mm}
+}
+.keygrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:4px}
+.keygrid div{border:1px solid var(--bd);border-radius:6px;padding:4px 6px;text-align:center;font-size:.95rem}
+.keygrid b{color:var(--pri);margin-right:4px}
+.kx{padding:6px 0;border-bottom:1px dashed var(--bd);font-size:.95rem}
+.kx b{color:var(--pri)}
+@media print{.keycard{break-inside:auto}.kx{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<!-- START -->
+<div id="vStart" class="wrap">
+  <div class="card">
+    <h1>பொதுத்தமிழ் – ஐம்பெருங்காப்பியங்கள், ஐஞ்சிறுகாப்பியங்கள், சங்க இலக்கியங்கள் – மாதிரித் தேர்வு</h1>
+    <div class="muted">50 வினாக்கள் · 30 நிமிடங்கள்</div>
+    <ul class="muted" style="padding-left:1.2rem">
+      <li>மொத்த வினாக்கள்: <b id="sTotal"></b> &nbsp;|&nbsp; நேரம்: <b id="sTime"></b> நிமிடங்கள் (ஒரு வினாவுக்கு 0.6 நிமிடம்)</li>
+      <li>நேரம் முடிந்ததும் தேர்வு தானாகச் சமர்ப்பிக்கப்படும்.</li>
+      <li>தவறான விடைக்கு மதிப்பெண் குறைப்பு இல்லை.</li>
+      <li>பக்கம் மீண்டும் ஏற்றப்பட்டாலும் (refresh / இணைப்பு துண்டிப்பு) உங்கள் விடைகள் சேமிக்கப்பட்டிருக்கும்; தொடர்ந்து எழுதலாம்.</li>
+    </ul>
+    <div id="resumeBox" class="card hide" style="background:#fff8e1">
+      <b>முடிக்கப்படாத தேர்வு உள்ளது.</b>
+      <div class="muted" id="resumeInfo"></div>
+      <div class="row" style="margin-top:8px"><button id="btnResume">தொடர்ந்து எழுது</button><button class="sec" id="btnDiscard">புதிதாகத் தொடங்கு</button></div>
+    </div>
+    <label for="inName">பெயர் / Name</label>
+    <input type="text" id="inName" autocomplete="name" maxlength="60">
+    <label for="inMob">கைப்பேசி எண் / Mobile</label>
+    <input type="tel" id="inMob" inputmode="numeric" autocomplete="tel" maxlength="10" placeholder="10 இலக்க எண்">
+    <div class="err" id="sErr"></div>
+    <button id="btnStart" style="width:100%;padding:13px;font-size:1.05rem">தேர்வைத் தொடங்கு</button>
+  </div>
+  <div class="card" id="histCard">
+    <b>முந்தைய முயற்சிகள்</b>
+    <div id="histList" class="muted">இதுவரை முயற்சி இல்லை.</div>
+  </div>
+</div>
+
+<!-- TEST -->
+<div id="vTest" class="hide">
+  <div class="bar"><div class="in">
+    <span class="pill" id="tPos"></span>
+    <span class="pill">இவ்வினா: <b id="tQ">0:00</b></span>
+    <span class="pill" id="tLeftP">மீதி: <b id="tLeft"></b></span>
+    <span class="pill" id="tAns"></span>
+  </div></div>
+  <div class="wrap">
+    <div class="card" id="qCard"></div>
+    <div class="nav">
+      <button class="sec" id="bPrev">◀ முந்தைய</button>
+      <button class="sec" id="bClear">விடையை நீக்கு</button>
+      <button id="bNext">அடுத்த ▶</button>
+    </div>
+    <div class="card">
+      <div class="row" style="justify-content:space-between"><b>வினா அட்டவணை</b><button class="warn" id="bSubmit">சமர்ப்பி</button></div>
+      <div class="pal" id="pal"></div>
+    </div>
+  </div>
+</div>
+
+<!-- RESULT -->
+<div id="vRes" class="wrap hide">
+  <div class="printhead"><h1>பொதுத்தமிழ் – ஐம்பெருங்காப்பியங்கள், ஐஞ்சிறுகாப்பியங்கள், சங்க இலக்கியங்கள் – மாதிரித் தேர்வு</h1></div>
+  <div class="card">
+    <h1>தேர்வு முடிவு</h1>
+    <div id="rWho" class="muted"></div>
+    <div class="stats" style="margin-top:10px">
+      <div class="stat"><div class="n" id="rScore"></div><div>மதிப்பெண்</div></div>
+      <div class="stat ok"><div class="n" id="rR"></div><div>சரி</div></div>
+      <div class="stat bad"><div class="n" id="rW"></div><div>தவறு</div></div>
+      <div class="stat na"><div class="n" id="rU"></div><div>விடையளிக்காதவை</div></div>
+      <div class="stat"><div class="n" id="rT"></div><div>எடுத்த நேரம்</div></div>
+    </div>
+    <div class="row noprint" style="margin-top:12px">
+      <button id="bPdf">PDF ஆகப் பதிவிறக்கு</button>
+      <button class="sec" id="bRetakeAll">முழுத் தேர்வை மீண்டும் எழுது</button>
+      <button class="sec" id="bRetakeWrong">தவறியவற்றை மட்டும்</button>
+      <button class="sec" id="bRetakeUn">விடையளிக்காதவற்றை மட்டும்</button>
+      <button class="sec" id="bRetakeAns">விடையளித்தவற்றை மட்டும்</button>
+      <button class="sec" id="bHome">முகப்பு</button>
+    </div>
+    <div class="muted noprint" style="margin-top:6px">PDF: திறக்கும் அச்சுச் சாளரத்தில் “Save as PDF” தேர்வு செய்யவும்.</div>
+  </div>
+  <div class="tabs">
+    <button data-f="all" class="on">அனைத்தும்</button>
+    <button data-f="r">சரி</button>
+    <button data-f="w">தவறு</button>
+    <button data-f="u">விடையளிக்காதவை</button>
+    <button data-f="key">விடைக்குறிப்பு &amp; விளக்கம்</button>
+  </div>
+  <div id="rList"></div>
+  <div id="rKey"></div>
+  <div class="pf"><div>ஒளிரும் வனவாசி அகாடமி, சேலம் (செல்:9789521578)</div></div>
+</div>
+
+<div id="dlg" class="hide noprint" style="position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:30;display:flex;align-items:center;justify-content:center;padding:16px">
+  <div class="card" style="max-width:420px;width:100%"><div id="dlgMsg" style="font-weight:600;margin-bottom:12px"></div>
+  <div class="row"><button class="warn" id="dlgYes">சமர்ப்பி</button><button class="sec" id="dlgNo">தேர்வைத் தொடர்</button></div></div>
+</div>
+
+<footer class="ft">ஒளிரும் வனவாசி அகாடமி, சேலம் (செல்:9789521578)</footer>
+
+<script>
+const QS = [{"q": "கீழ்க்கண்ட கூற்றுகளை ஆராய்க:", "l": ["கூற்று (A): சிலப்பதிகாரம் ‘குடிமக்கள் காப்பியம்’ என அழைக்கப்படுகிறது.", "காரணம் (R): அரசர்களை மட்டுமே பாட்டுடைத் தலைவர்களாகக் கொண்டு பாடப்பட்டு வந்த மரபை மாற்றி, வணிகர் குலத்தைச் சேர்ந்த கோவலனையும் கண்ணகியையும் முதன்மைப் பாத்திரங்களாகக் கொண்டு பாடப்பட்டதால் இப்பெயர் பெற்றது."], "e": "அரசரை அன்றி, வணிகர் குலக் குடிமக்களான கோவலனையும் கண்ணகியையும் தலைமை மாந்தராகக் கொண்டதால் சிலப்பதிகாரம் ‘குடிமக்கள் காப்பியம்’ எனப்படுகிறது.", "m": null, "o": ["(A) மற்றும் (R) இரண்டும் சரி; மேலும் (R) என்பது (A)-விற்குச் சரியான விளக்கம்.", "(A) மற்றும் (R) இரண்டும் சரி; ஆனால் (R) என்பது (A)-விற்குச் சரியான விளக்கம் அல்ல.", "(A) சரி; ஆனால் (R) தவறு.", "(A) தவறு; ஆனால் (R) சரி."], "a": 0}, {"q": "பொருத்துக (சிலப்பதிகாரக் காதைகள் - அவற்றின் நிகழ்வுகள்):", "l": null, "e": "கனாத்திறம் உரைத்த காதை – மாலதி; கடலாடு காதை – மாதவியின் பதினொரு ஆடல்கள்; ஊர்சூழ் வரி – கண்ணகி வீதிகளில் அழுதல்; வழக்குரை காதை – பாண்டியன் உயிர் துறத்தல்.", "m": {"h": ["காதை", "நிகழ்வு"], "L": ["1. கனாத்திறம் உரைத்த காதை", "2. கடலாடு காதை", "3. ஊர்சூழ் வரி", "4. வழக்குரை காதை"], "R": ["i) மாதவியின் பதினொரு வகை ஆடல்கள்", "ii) மாலதி தன் மாற்றாந்தாய் குழந்தைக்குப் பால் புகட்டல்", "iii) பாண்டியன் நெடுஞ்செழியன் உயிர் துறத்தல்", "iv) கண்ணகி மதுரை வீதிகளில் சுழன்று அழுதல்"]}, "o": ["1-ii, 2-iv, 3-i, 4-iii", "1-iii, 2-i, 3-iv, 4-ii", "1-i, 2-ii, 3-iii, 4-iv", "1-ii, 2-i, 3-iv, 4-iii"], "a": 3}, {"q": "மணிமேகலையில் கீழ்க்கண்ட நிகழ்வுகளைக் காலவரிசைப்படுத்துக:", "l": ["1. ஆபுத்திரன் கையிலிருந்த அமுதசுரபி கோமுகிப் பொய்கையில் விழுதல்.", "2. தீவதிலகை மணிமேகலைக்கு அமுதசுரபியின் வரலாற்றைக் கூறுதல்.", "3. ஆதிரையிடம் மணிமேகலை முதன்முதலில் பிச்சை ஏற்றல்.", "4. காயசண்டிகையின் யானைத்தீப் பசியை மணிமேகலை போக்குதல்."], "e": "ஆபுத்திரன் அமுதசுரபியைப் பொய்கையில் இட்டது முன்நிகழ்வு; பின் தீவதிலகை அதன் வரலாற்றைக் கூறுகிறாள்; ஆதிரை முதல் பிச்சை இடுகிறாள்; அடுத்துக் காயசண்டிகையின் பசி நீங்குகிறது.", "m": null, "o": ["1, 3, 2, 4", "2, 1, 3, 4", "1, 2, 3, 4", "2, 3, 1, 4"], "a": 2}, {"q": "சீவக சிந்தாமணியின் இலம்பகங்களைச் சரியான வரிசையில் தேர்ந்தெடுக்க:", "l": null, "e": "சீவக சிந்தாமணியின் 13 இலம்பகங்களுள் முதல் நான்கு: நாமகள், கோவிந்தையார், காந்தருவதத்தையார், குணமாலையார்.", "m": null, "o": ["கோவிந்தையார், நாமகள், குணமாலையார், காந்தருவதத்தையார்", "நாமகள், காந்தருவதத்தையார், கோவிந்தையார், குணமாலையார்", "நாமகள், குணமாலையார், கோவிந்தையார், காந்தருவதத்தையார்", "நாமகள், கோவிந்தையார், காந்தருவதத்தையார், குணமாலையார்"], "a": 3}, {"q": "தவறான இணையைத் தேர்ந்தெடுக்க (காப்பியங்கள் - உரையாசிரியர்கள்):", "l": null, "e": "மணிமேகலைக்குப் பழைய உரை கிடையாது; அடியார்க்கு நல்லார் சிலப்பதிகாரத்திற்கு உரை எழுதியவர்.", "m": null, "o": ["மணிமேகலை - அடியார்க்கு நல்லார்", "குண்டலகேசி - உரை கிடைக்கப்பெறவில்லை", "சிலப்பதிகாரம் - அரும்பத உரையாசிரியர்", "சீவக சிந்தாமணி - நச்சினார்க்கினியர்"], "a": 0}, {"q": "“பத்தினிப் பெண்டிர்க்குப் பாரோர் எடுக்கும் / சித்திரச் சிலைக்குச் செங்கோல் வழுவா / மன்னர் வேண்டும்” - இவ்வரிகள் உணர்த்தும் காப்பியக் குறிப்பு எது?", "l": null, "e": "பத்தினிப் பெண்ணுக்குச் சிலை எடுத்தலைக் குறிக்கிறது; சேரன் செங்குட்டுவன் இமயத்திலிருந்து கல் கொணர்ந்து கண்ணகிக்குக் கோட்டம் அமைத்தான் (வஞ்சிக் காண்டம்).", "m": null, "o": ["மணிமேகலை பௌத்த மதம் தழுவுதல்", "கண்ணகிக்குக் கல் எடுத்துக் கோட்டம் அமைத்தல்", "சுதமதி வரலாறு", "மாதவி துறவு பூணுதல்"], "a": 1}, {"q": "குண்டலகேசி காப்பியத்தின் கதைத் தலைவி பத்திரை, தன் கணவன் காளனை மலை உச்சியிலிருந்து தள்ளி வீழ்த்தியதற்கான காரணம் என்ன?", "l": null, "e": "காளன் தன்னைக் கொல்ல மலை உச்சிக்கு அழைத்து வந்ததை அறிந்த பத்திரை, அவனை வலம் வருவதுபோல் வந்து தள்ளிவிட்டுத் தன்னைக் காத்துக்கொண்டாள்.", "m": null, "o": ["காளன் பத்திரையை மலை உச்சியிலிருந்து தள்ளிக் கொல்ல முயன்றதால் தற்காப்புக்காக", "காளன் பத்திரையின் நகைகளைப் பறிக்க முயன்றதால்", "பௌத்த மதத்திற்கு மாற மறுத்ததால்", "தந்தையின் ஆணையை நிறைவேற்றுவதற்காக"], "a": 0}, {"q": "வளையாபதி காப்பியத்திலிருந்து பாடல்களைத் தனது உரையில் அதிகமாக மேற்கோள் காட்டியுள்ள உரையாசிரியர் யார்?", "l": null, "e": "அடியார்க்கு நல்லார் தம் சிலப்பதிகார உரையில் வளையாபதிப் பாடல்களை மேற்கோள் காட்டியுள்ளார்.", "m": null, "o": ["பரிமேலழகர்", "அடியார்க்கு நல்லார்", "நச்சினார்க்கினியர்", "இளம்பூரணர்"], "a": 1}, {"q": "சிலப்பதிகாரத்தில் ‘கவுந்தியடிகள்’ எந்தச் சமயத்தைச் சார்ந்த பெண் துறவி?", "l": null, "e": "கோவலன், கண்ணகியுடன் மதுரைக்கு வழித்துணையாகச் சென்ற கவுந்தியடிகள் சமணப் பெண் துறவி.", "m": null, "o": ["பௌத்த சமயம்", "சைவ சமயம்", "சமண சமயம்", "ஆசீவக சமயம்"], "a": 2}, {"q": "மணிமேகலையில் இடம்பெறும் ‘சமயக் கணக்கர் தம் திறம் கேட்ட காதை’யில் எத்தனை சமயத் தத்துவங்கள் விவாதிக்கப்படுகின்றன?", "l": null, "e": "அளவைவாதி, சைவவாதி, பிரமவாதி, வைணவவாதி, வேதவாதி, ஆசீவகவாதி, நிகண்டவாதி, சாங்கியவாதி, வைசேடிகவாதி, பூதவாதி எனப் பத்து.", "m": null, "o": ["8 சமயங்கள்", "6 சமயங்கள்", "12 சமயங்கள்", "10 சமயங்கள் (அளவைவாதி முதல் பூதவாதி ஈறாக)"], "a": 3}, {"q": "சீவக சிந்தாமணிக்கு வழங்கும் வேறு பெயர்களுள் பொருந்தாதது எது?", "l": null, "e": "‘இயற்கை இன்பக்கலம்’ என்பது கலித்தொகையைக் குறிக்கும்; சீவக சிந்தாமணி ‘இயற்கைத் தவம்’ எனப்படும்.", "m": null, "o": ["இயற்கை இன்பக்கலம்", "முக்தி நூல்", "முடிபொருள் தொடர்நிலைச் செய்யுள்", "மணநூல்"], "a": 0}, {"q": "“மண்திணி ஞாலத்து வாழ்வோர்க் கெல்லாம் / உண்டி கொடுத்தோர் உயிர்கொடுத் தோரே” - இவ்வரிகள் இடம்பெறும் இரண்டு இலக்கியங்கள் எவை?", "l": null, "e": "இரண்டு அடிகளும் மணிமேகலையில் உள்ளன; ‘உண்டி கொடுத்தோர் உயிர்கொடுத் தோரே’ என்னும் அடி புறநானூற்றிலும் (பாடல் 18) உள்ளது.", "m": null, "o": ["சிலப்பதிகாரம் மற்றும் மணிமேகலை", "பதிற்றுப்பத்து மற்றும் மணிமேகலை", "புறநானூறு மற்றும் மணிமேகலை", "புறநானூறு மற்றும் திருக்குறள்"], "a": 2}, {"q": "சிலப்பதிகாரத்தில் மதுரை நகரத்தின் காவல் தெய்வமாகக் குறிப்பிடப்படுபவர் யார்?", "l": null, "e": "மதுராபதித் தெய்வம் கண்ணகியிடம் கோவலனின் முற்பிறப்பு வரலாற்றைக் கூறுகிறது (கட்டுரை காதை). சம்பாபதி புகார் நகரின் காவல் தெய்வம்.", "m": null, "o": ["மதுராபதி தெய்வம்", "சம்பாபதி தெய்வம்", "கொற்றவை", "மணிமேகலா தெய்வம்"], "a": 0}, {"q": "ஐம்பெருங்காப்பியங்களுள் ‘விருத்தப்பாவால்’ இயற்றப்பட்ட முதல் காப்பியம் எது?", "l": null, "e": "திருத்தக்கதேவர் இயற்றிய சீவக சிந்தாமணியே விருத்தப்பாவால் அமைந்த முதல் காப்பியம்.", "m": null, "o": ["குண்டலகேசி", "சிலப்பதிகாரம்", "சீவக சிந்தாமணி", "வளையாபதி"], "a": 2}, {"q": "மணிமேகலையில் மாதவியின் தாய் சித்ராபதி, மணிமேகலையை நாட்டியக் கலையில் ஈடுபடுத்த யாரைத் தூது அனுப்பினாள்?", "l": null, "e": "ஊரலர் உரைத்த காதையில் சித்ராபதி, மாதவியின் தோழி வயந்தமாலையைத் தூது அனுப்புகிறாள்.", "m": null, "o": ["வயந்தமாலை", "மாதரி", "தேவந்தி", "சுதமதி"], "a": 0}, {"q": "சிலப்பதிகாரத்தில் ‘கானல் வரி’ பாடல்கள் பாடப்பட்ட இடம் எது?", "l": null, "e": "இந்திர விழாவின் இறுதியில் புகார்க் கடற்கரையில் கோவலனும் மாதவியும் யாழிசையுடன் கானல் வரி பாடினர்.", "m": null, "o": ["வஞ்சி மாநகரம்", "உறையூர்", "காவிரிப்பூம்பட்டினத்துக் கடற்கரை", "மதுரை வைகைக் கரை"], "a": 2}, {"q": "பொருத்துக (ஐம்பெருங்காப்பியங்கள் - ஆசிரியர்கள்):", "l": null, "e": "சிலப்பதிகாரம் – இளங்கோவடிகள்; மணிமேகலை – சீத்தலைச் சாத்தனார்; சீவக சிந்தாமணி – திருத்தக்கத் தேவர்; குண்டலகேசி – நாதகுத்தனார்.", "m": {"h": ["காப்பியம்", "ஆசிரியர்"], "L": ["1. சிலப்பதிகாரம்", "2. மணிமேகலை", "3. சீவக சிந்தாமணி", "4. குண்டலகேசி"], "R": ["i) நாதகுத்தனார்", "ii) திருத்தக்கத் தேவர்", "iii) சீத்தலைச் சாத்தனார்", "iv) இளங்கோவடிகள்"]}, "o": ["1-i, 2-iii, 3-ii, 4-iv", "1-iii, 2-iv, 3-ii, 4-i", "1-iv, 2-iii, 3-ii, 4-i", "1-iv, 2-ii, 3-iii, 4-i"], "a": 2}, {"q": "கீழ்க்கண்ட கூற்றுகளை ஆராய்க (நீலகேசி):", "l": ["கூற்று 1: நீலகேசி தமிழில் எழுதப்பட்ட முதல் தருக்க நூலாகக் கருதப்படுகிறது.", "கூற்று 2: நீலகேசியின் ஆசிரியர் பெயர் நாதகுத்தனார் ஆவார்."], "e": "நீலகேசியின் ஆசிரியர் பெயர் தெரியவில்லை; நாதகுத்தனார் குண்டலகேசியின் ஆசிரியர்.", "m": null, "o": ["கூற்று 1 மட்டும் சரி", "கூற்று 2 மட்டும் சரி", "இரண்டும் சரி", "இரண்டும் தவறு"], "a": 0}, {"q": "சூளாமணி காப்பியத்தில் திவிட்டன் - விசயன் ஆகியோரின் தந்தை பயாபதி ஆட்சி செய்த நாடு எது?", "l": null, "e": "பயாபதி சுரமை நாட்டைப் போதன மாநகரைத் தலைநகராகக் கொண்டு ஆண்டான்.", "m": null, "o": ["அவந்தி நாடு", "வத்தவ நாடு", "சுரமை நாடு (போதன மாநகர்)", "இராசமாபுரம்"], "a": 2}, {"q": "யசோதர காவியத்தில் யசோதரனும் அவனது தாயும் மாக்கோழியைப் பலியிட்டதால் எத்தனை பிறவிகள் எடுத்துத் துன்புற்றனர்?", "l": null, "e": "மயில், முள்ளம்பன்றி, மீன், ஆடு முதலிய விலங்கு, பறவைப் பிறவிகளை அடுத்து, அபயருசி, அபயமதி என்னும் மனிதப் பிறவியையும் சேர்த்து ஏழு.", "m": null, "o": ["3 பிறவிகள்", "10 பிறவிகள்", "7 பிறவிகள்", "5 பிறவிகள்"], "a": 2}, {"q": "உதயணகுமார காவியத்தின் ஆறு காண்டங்களைச் சரியான வரிசையில் தேர்ந்தெடுக்க:", "l": null, "e": "நூலின் காண்ட வரிசை: உஞ்சை, இலாவாண, மகத, வத்தவ, நரவாகன, துறவு.", "m": null, "o": ["உஞ்சைக் காண்டம், மகத காண்டம், இலாவாண காண்டம், வத்தவ காண்டம், துறவுக் காண்டம், நரவாகன காண்டம்", "உஞ்சைக் காண்டம், இலாவாண காண்டம், மகத காண்டம், வத்தவ காண்டம், நரவாகன காண்டம், துறவுக் காண்டம்", "இலாவாண காண்டம், உஞ்சைக் காண்டம், மகத காண்டம், வத்தவ காண்டம், நரவாகன காண்டம், துறவுக் காண்டம்", "வத்தவ காண்டம், உஞ்சைக் காண்டம், இலாவாண காண்டம், மகத காண்டம், நரவாகன காண்டம், துறவுக் காண்டம்"], "a": 1}, {"q": "நாககுமார காவியத்திற்கு வழங்கப்படும் வேறு பெயர் என்ன?", "l": null, "e": "நாகபஞ்சமி நோன்பின் சிறப்பைக் கூறுவதால் ‘நாகபஞ்சமி கதை’ எனவும் வழங்கும்.", "m": null, "o": ["நாகமணி காவியம்", "நாகபஞ்சமி கதை", "சிரேணிகர் கதை", "குண்டலக் கதை"], "a": 1}, {"q": "பொருத்துக (ஐஞ்சிறுகாப்பியங்கள் - கதைத் தலைவர்கள்):", "l": null, "e": "சூளாமணி – திவிட்டன்; யசோதர காவியம் – யசோதரன்; உதயணகுமார காவியம் – உதயணன்; நாககுமார காவியம் – நாககுமாரன்.", "m": {"h": ["காப்பியம்", "கதைத் தலைவர்"], "L": ["1. சூளாமணி", "2. யசோதர காவியம்", "3. உதயணகுமார காவியம்", "4. நாககுமார காவியம்"], "R": ["i) யசோதரன்", "ii) திவிட்டன்", "iii) நாககுமாரன்", "iv) உதயணன்"]}, "o": ["1-ii, 2-iv, 3-i, 4-iii", "1-i, 2-ii, 3-iv, 4-iii", "1-iii, 2-i, 3-iv, 4-ii", "1-ii, 2-i, 3-iv, 4-iii"], "a": 3}, {"q": "நீலகேசி காப்பியத்தில் ‘பழையனூர் நீலி’யைச் சமண சமயத்திற்கு மாற்றி ஞானம் புகட்டிய முனிவர் யார்?", "l": null, "e": "முனிச்சந்திர முனிவரே நீலிக்குச் சமண அறம் உரைத்தவர்; வாமன முனிவர் நீலகேசியின் உரையாசிரியர்.", "m": null, "o": ["முனிச்சந்திர முனிவர்", "வாமன முனிவர்", "அக்கலங்கர்", "சமந்தபத்திரர்"], "a": 0}, {"q": "“ஐம்பெருங்காப்பியங்களுள் ஒன்றான சீவக சிந்தாமணியை விடச் சிறந்த நடையழகு கொண்டது” என அறிஞர்களால் பாராட்டப்படும் ஐஞ்சிறுகாப்பியம் எது?", "l": null, "e": "தோலாமொழித் தேவர் இயற்றிய சூளாமணி, சிந்தாமணியினும் சிறந்த நடையழகு கொண்டதெனப் போற்றப்படுகிறது.", "m": null, "o": ["நீலகேசி", "சூளாமணி", "உதயணகுமார காவியம்", "யசோதர காவியம்"], "a": 1}, {"q": "ஐஞ்சிறுகாப்பியங்களுள் ஆசிரியர் பெயர் தெரிந்த ஒரே நூல் எது?", "l": null, "e": "சூளாமணியின் ஆசிரியர் தோலாமொழித் தேவர்; மற்ற நான்கின் ஆசிரியர் பெயர்கள் உறுதியாகத் தெரியவில்லை.", "m": null, "o": ["நாககுமார காவியம்", "சூளாமணி (தோலாமொழித் தேவர்)", "யசோதர காவியம்", "நீலகேசி"], "a": 1}, {"q": "உதயணகுமார காவியத்தில் உதயணன் வாசவதத்தையை எந்த இசைக்கருவியின் மூலம் தன்வசப்படுத்தினான்?", "l": null, "e": "யானைகளையும் வசப்படுத்தும் ‘கோடபதி’ என்னும் யாழ் உதயணனுக்கு உரியது.", "m": null, "o": ["செங்கோட்டியாழ்", "சகோட யாழ்", "கோடபதி எனும் யாழ்", "மகர யாழ்"], "a": 2}, {"q": "யசோதர காவியம் எந்தப் பாவகையால் இயற்றப்பட்டது?", "l": null, "e": "ஐஞ்சிறுகாப்பியங்களுள் ஒன்றான யசோதர காவியம் விருத்தப்பாவால் ஆனது.", "m": null, "o": ["கலிப்பா", "ஆசிரியப்பா", "வெண்பா", "விருத்தப்பா"], "a": 3}, {"q": "நீலகேசி காப்பியத்தில் மொத்தம் எத்தனை சருக்கங்கள் உள்ளன?", "l": null, "e": "தருமவுரைச் சருக்கம் முதல் பூதவாதச் சருக்கம் வரை பத்துச் சருக்கங்கள் உள்ளன.", "m": null, "o": ["5 சருக்கங்கள்", "10 சருக்கங்கள் (தருமவுரைச் சருக்கம் முதல் பூதவாதச் சருக்கம் வரை)", "12 சருக்கங்கள்", "8 சருக்கங்கள்"], "a": 1}, {"q": "“கல்லா ஒருவன் தகைமை தலைப்பெய்து / சொல்லாடச் சோர்வு படும்” - இக்குறட்பாவின் கருத்தோடு தொடர்புடைய தருக்க வாதங்கள் நிறைந்த ஐஞ்சிறுகாப்பியம் எது?", "l": null, "e": "நீலகேசி பிற சமயத்தாருடன் வாதிட்டு வெல்லும் தருக்க நூல். குறள் 405, ‘கல்லாமை’ அதிகாரம்.", "m": null, "o": ["நீலகேசி", "உதயணகுமார காவியம்", "நாககுமார காவியம்", "சூளாமணி"], "a": 0}, {"q": "ஐஞ்சிறுகாப்பியங்கள் என்ற வகைப்பாட்டை முதன்முதலில் பயன்படுத்திய இலக்கண உரையாசிரியர் யார்?", "l": null, "e": "சி.வை. தாமோதரம்பிள்ளை சூளாமணிப் பதிப்புரையில் இவ்வகைப்பாட்டைக் குறிப்பிட்டார்; ‘ஐம்பெருங்காப்பியம்’ என்னும் தொடரைக் குறித்தவர் மயிலைநாதர்.", "m": null, "o": ["நச்சினார்க்கினியர்", "சி.வை. தாமோதரம்பிள்ளை (சூளாமணிப் பதிப்புரையில்)", "மயிலைநாதர்", "உ.வே. சாமிநாதையர்"], "a": 1}, {"q": "சூளாமணியில் திவிட்டனின் தமையன் பெயர் என்ன?", "l": null, "e": "விசயன் தமையன்; திவிட்டன் தம்பி; பயாபதி தந்தை; அச்சுவக்கிரீவன் பகைவன்.", "m": null, "o": ["சயந்தன்", "அச்சுவக்கிரீவன்", "பயாபதி", "விசயன்"], "a": 3}, {"q": "பொருத்துக (எட்டுத்தொகை நூல்கள் - தொகுத்தவர்கள்):", "l": null, "e": "அகநானூறு – உருத்திரசன்மர்; குறுந்தொகை – பூரிக்கோ; ஐங்குறுநூறு – கூடலூர் கிழார்; கலித்தொகை – நல்லந்துவனார்.", "m": {"h": ["நூல்", "தொகுத்தவர்"], "L": ["1. அகநானூறு", "2. குறுந்தொகை", "3. ஐங்குறுநூறு", "4. கலித்தொகை"], "R": ["i) பூரிக்கோ", "ii) உருத்திரசன்மர்", "iii) நல்லந்துவனார்", "iv) கூடலூர் கிழார்"]}, "o": ["1-iv, 2-i, 3-ii, 4-iii", "1-ii, 2-i, 3-iv, 4-iii", "1-i, 2-ii, 3-iv, 4-iii", "1-ii, 2-iv, 3-i, 4-iii"], "a": 1}, {"q": "கீழ்க்கண்ட கூற்றுகளை ஆராய்க (பத்துப்பாட்டு):", "l": ["கூற்று 1: பத்துப்பாட்டில் ‘முருகு’ எனத் தொடங்கும் நூல் திருமுருகாற்றுப்படை.", "கூற்று 2: பத்துப்பாட்டில் புறப்பொருள் நூல்கள் 6, அகப்பொருள் நூல்கள் 3, அகமும் புறமும் கலந்த நூல் 1 (நெடுநல்வாடை)."], "e": "பத்துப்பாட்டு நூல்களைக் கூறும் வெண்பா ‘முருகு’ (திருமுருகாற்றுப்படை) எனத் தொடங்குகிறது. புறம் 6: ஐந்து ஆற்றுப்படைகள், மதுரைக்காஞ்சி; அகம் 3: முல்லைப்பாட்டு, குறிஞ்சிப்பாட்டு, பட்டினப்பாலை.", "m": null, "o": ["கூற்று 1 மற்றும் 2 சரி", "கூற்று 1 மட்டும் சரி", "கூற்று 2 மட்டும் சரி", "இரண்டும் தவறு"], "a": 0}, {"q": "அகநானூற்றின் பாடல் வைப்பு முறையில் ‘குறிஞ்சி’த் திணைப் பாடல்கள் எந்த எண்களில் அமைந்துள்ளன?", "l": null, "e": "2, 8 என முடியும் எண்கள் குறிஞ்சி; 4 – முல்லை; 6 – மருதம்; 10 – நெய்தல்; ஒற்றைப்படை எண்கள் – பாலை.", "m": null, "o": ["1, 3, 5, 7...", "6, 16, 26, 36...", "2, 8, 12, 18, 22, 28...", "4, 14, 24, 34..."], "a": 2}, {"q": "“அற்றைத் திங்கள் அவ்வெண் நிலவில் / எந்தையும் உடையேம் எம் குன்றும் பிறர் கொளார்” - இப்புறநானூற்றுப் பாடலைப் பாடியவர்கள் யார்?", "l": null, "e": "தந்தை பாரியையும் பறம்பு மலையையும் இழந்த பாரி மகளிர் பாடிய பாடல் (புறநானூறு 112).", "m": null, "o": ["ஔவையார்", "காக்கைப்பாடினியார்", "பாரி மகளிர் (அங்கவை, சங்கவை)", "வெள்ளிவீதியார்"], "a": 2}, {"q": "பத்துப்பாட்டில் ‘பெரும்பாணாற்றுப்படை’ மற்றும் ‘பட்டினப்பாலை’ ஆகிய இரு நூல்களையும் பாடிய புலவர் யார்?", "l": null, "e": "பெரும்பாணாற்றுப்படை இளந்திரையனையும், பட்டினப்பாலை கரிகாலனையும் பாட்டுடைத் தலைவராகக் கொண்டவை; இரண்டையும் பாடியவர் கடியலூர் உருத்திரங்கண்ணனார்.", "m": null, "o": ["நத்தத்தனார்", "மாங்குடி மருதனார்", "நக்கீரர்", "கடியலூர் உருத்திரங்கண்ணனார்"], "a": 3}, {"q": "தவறான இணையைத் தேர்ந்தெடுக்க (ஐங்குறுநூறு திணை - புலவர்):", "l": null, "e": "ஐங்குறுநூற்றில் பாலைத் திணையைப் பாடியவர் ஓதலாந்தையார்; பேயனார் முல்லைத் திணையைப் பாடியவர்.", "m": null, "o": ["மருதம் - ஓரம்போகியார்", "குறிஞ்சி - கபிலர்", "நெய்தல் - அம்மூவனார்", "பாலை - பேயனார்"], "a": 3}, {"q": "பதிற்றுப்பத்தில் ஒவ்வொரு பாடலின் இறுதியிலும் இடம்பெறும் ‘துறை, வண்ணம், தூக்கு, பெயர்’ ஆகியவற்றுள் ‘பெயர்’ என்பது எதைக் குறிக்கிறது?", "l": null, "e": "பாடலில் வரும் சிறப்பான தொடரே அப்பாடலின் பெயராக அமைகிறது.", "m": null, "o": ["ஊரின் பெயர்", "பாடலில் இடம்பெற்றுள்ள சிறப்பான தொடர் (உவமை / அடைமொழி)", "பாடிய புலவரின் பெயர்", "பாட்டுடைத் தலைவனின் பெயர்"], "a": 1}, {"q": "“யாயும் ஞாயும் யாரா கியரோ / எந்தையும் நுந்தையும் எம்முறைக் கேளிர்” - இவ்வரிகள் இடம்பெறும் குறுந்தொகைப் பாடலைப் பாடியவர் யார்?", "l": null, "e": "‘செம்புலப் பெயல்நீர் போல’ என்னும் உவமையால் பெயர் பெற்றவர் செம்புலப்பெயனீரார் (குறுந்தொகை 40).", "m": null, "o": ["கபிலர்", "செம்புலப்பெயனீரார்", "குறுங்குடி மருதனார்", "அணிலாடு முன்றிலார்"], "a": 1}, {"q": "பரிபாடலில் எந்தத் தெய்வங்கள் பற்றிய பாடல்கள் மட்டுமே தற்போது நமக்குக் கிடைத்துள்ளன?", "l": null, "e": "பரிபாடலின் 70 பாடல்களுள் இன்று கிடைக்கும் 22 பாடல்கள் திருமால், செவ்வேள், வையை பற்றியவை.", "m": null, "o": ["திருமால், வையை, காவிரி", "முருகன், இந்திரன், வருணன்", "சிவன், திருமால், கொற்றவை", "திருமால், செவ்வேள் (முருகன்), வையை ஆறு"], "a": 3}, {"q": "பத்துப்பாட்டில் ‘மலைபடுகடாம்’ நூலுக்கு அப்பெயர் வரக் காரணம் என்ன?", "l": null, "e": "மலைக்கு யானையை உவமித்து, அங்கு எழும் ஓசையை அதன் மதமாகக் கூறுவதால் ‘மலைபடுகடாம்’; கூத்தராற்றுப்படை எனவும் வழங்கும்.", "m": null, "o": ["நன்னன் மலையைப் பரிசாக அளித்ததால்", "மலையின் உயரத்தைக் கூறுவதால்", "மலைவாழ் மக்களின் வாழ்க்கையைப் பாடுவதால்", "மலையில் எழும் பலவகை ஓசைகளை யானையின் மதத்திற்கு (கடாம்) உவமித்துக் கூறியதால்"], "a": 3}, {"q": "எட்டுத்தொகை நூல்களுள் ‘நல்’ என்ற அடைமொழி பெற்ற நூல் எது?", "l": null, "e": "நல் + திணை = நற்றிணை. எட்டுத்தொகை வெண்பாவும் ‘நற்றிணை நல்ல குறுந்தொகை’ எனத் தொடங்குகிறது.", "m": null, "o": ["பரிபாடல்", "கலித்தொகை", "நற்றிணை", "குறுந்தொகை"], "a": 2}, {"q": "கலித்தொகையில் ‘நெய்தற்கலி’ப் பாடல்களைப் பாடிய புலவர் யார்?", "l": null, "e": "நெய்தல் – நல்லந்துவனார்; பாலை – பெருங்கடுங்கோ; குறிஞ்சி – கபிலர்; மருதம் – மருதன் இளநாகனார்; முல்லை – சோழன் நல்லுருத்திரன்.", "m": null, "o": ["நல்லந்துவனார்", "மருதன் இளநாகனார்", "பெருங்கடுங்கோ", "சோழன் நல்லுருத்திரன்"], "a": 0}, {"q": "“நெல்லும் உயிரன்றே நீரும் உயிரன்றே / மன்னன் உயிர்த்தே மலர்தலை உலகம்” - இவ்வரிகளைப் பாடிய சங்கப் புலவர் யார்?", "l": null, "e": "மன்னனே உலகின் உயிர் எனக் கூறும் இப்பாடல் புறநானூறு 186; பாடியவர் மோசிகீரனார்.", "m": null, "o": ["கபிலர்", "கோவூர் கிழார்", "பரணர்", "மோசிகீரனார்"], "a": 3}, {"q": "சிறுபாணாற்றுப்படையின் பாட்டுடைத் தலைவன் நல்லியக்கோடன் எந்த நாட்டை ஆட்சி செய்தான்?", "l": null, "e": "நல்லியக்கோடன் ஓய்மா நாட்டு மன்னன்; சிறுபாணாற்றுப்படையைப் பாடியவர் நத்தத்தனார்.", "m": null, "o": ["நன்னன் நாடு", "தொண்டை நாடு", "பாண்டிய நாடு", "ஓய்மா நாடு"], "a": 3}, {"q": "அகநானூற்றில் ‘மணிமிடை பவளம்’ என்ற பிரிவில் உள்ள பாடல்களின் எண்ணிக்கை என்ன?", "l": null, "e": "களிற்றியானை நிரை 120 (1–120); மணிமிடை பவளம் 180 (121–300); நித்திலக்கோவை 100 (301–400).", "m": null, "o": ["100 பாடல்கள்", "180 பாடல்கள் (121 முதல் 300 வரை)", "120 பாடல்கள்", "200 பாடல்கள்"], "a": 1}, {"q": "“கற்றறிந்தார் ஏத்தும் கலி” எனப் போற்றப்படும் நூல் எது?", "l": null, "e": "எட்டுத்தொகை நூல்களைக் கூறும் வெண்பா கலித்தொகையை ‘கற்றறிந்தார் ஏத்தும் கலி’ எனச் சிறப்பிக்கிறது.", "m": null, "o": ["கலித்தொகை", "குறுந்தொகை", "பரிபாடல்", "நற்றிணை"], "a": 0}, {"q": "மதுரைக்காஞ்சியில் மாங்குடி மருதனார் எந்தப் பாண்டிய மன்னனுக்கு நிலையாமை அறத்தை எடுத்துரைக்கிறார்?", "l": null, "e": "மதுரைக்காஞ்சியின் பாட்டுடைத் தலைவன் தலையாலங்கானத்துச் செருவென்ற நெடுஞ்செழியன்; ‘காஞ்சி’ நிலையாமையைக் குறிக்கும்.", "m": null, "o": ["பாண்டியன் பல்யாகசாலை முதுகுடுமிப் பெருவழுதி", "தலையாலங்கானத்துச் செருவென்ற பாண்டியன் நெடுஞ்செழியன்", "ஆரியப்படை கடந்த நெடுஞ்செழியன்", "பாண்டியன் உக்கிரப் பெருவழுதி"], "a": 1}, {"q": "சங்க இலக்கியங்களை முதன்முதலில் அச்சில் பதிப்பித்துத் தமிழுலகிற்கு வழங்கிய முன்னோடிகளுள் ‘பத்துப்பாட்டு’ நூலை முதலில் பதிப்பித்தவர் யார்?", "l": null, "e": "உ.வே. சாமிநாதையர் பத்துப்பாட்டை நச்சினார்க்கினியர் உரையுடன் 1889இல் பதிப்பித்தார்.", "m": null, "o": ["உ.வே. சாமிநாதையர் (1889)", "சி.வை. தாமோதரம்பிள்ளை", "ச. வையாபுரிப் பிள்ளை", "ஆறுமுக நாவலர்"], "a": 0}];
+const TEST_ID = "Tamil_Unit7_Kaappiyangal_Sanga_Ilakkiyam_50Q_Test_Tamil_v2";
+const PER_Q_SEC = 36; // 0.6 minute
+const L = ["அ","ஆ","இ","ஈ"];
+const KEY_CUR = TEST_ID + ":current", KEY_HIST = TEST_ID + ":history", KEY_USER = TEST_ID + ":user";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function store(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+function load(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
+function fmt(sec){ sec = Math.max(0, Math.round(sec)); const m = Math.floor(sec/60), s = sec%60; return m + ":" + String(s).padStart(2,"0"); }
+function fmtLong(sec){ sec = Math.max(0, Math.round(sec)); const h = Math.floor(sec/3600), m = Math.floor(sec%3600/60), s = sec%60; return (h? h+":"+String(m).padStart(2,"0") : m) + ":" + String(s).padStart(2,"0"); }
+
+let S = null, tick = null, lastTs = 0;
+
+function show(v){ ["vStart","vTest","vRes"].forEach(x => $(x).classList.toggle("hide", x !== v)); window.scrollTo(0,0); }
+
+function qHtml(q){
+  let h = '<div class="qtext">' + esc(q.q) + '</div>';
+  if (q.l) h += '<div class="lines">' + q.l.map(x => '<div>' + esc(x) + '</div>').join("") + '</div>';
+  if (q.m) {
+    h += '<table class="mt"><tr><th>' + esc(q.m.h[0]) + '</th><th>' + esc(q.m.h[1]) + '</th></tr>';
+    for (let i = 0; i < 4; i++) h += '<tr><td>' + esc(q.m.L[i]) + '</td><td>' + esc(q.m.R[i]) + '</td></tr>';
+    h += '</table>';
+  }
+  return h;
+}
+
+/* ---------- start screen ---------- */
+function initStart(){
+  $("sTotal").textContent = QS.length;
+  $("sTime").textContent = (QS.length * PER_Q_SEC / 60).toFixed(0);
+  const u = load(KEY_USER, null);
+  if (u){ $("inName").value = u.name || ""; $("inMob").value = u.mob || ""; }
+  const cur = load(KEY_CUR, null);
+  if (cur && !cur.done){
+    $("resumeBox").classList.remove("hide");
+    const left = Math.max(0, (cur.deadline - Date.now())/1000);
+    $("resumeInfo").textContent = cur.name + " · " + cur.order.length + " வினாக்கள் · " + Object.keys(cur.ans).length + " விடையளிக்கப்பட்டவை · மீதி நேரம் " + fmtLong(left);
+  } else $("resumeBox").classList.add("hide");
+  renderHist();
+  show("vStart");
+}
+function renderHist(){
+  const H = load(KEY_HIST, []);
+  if (!H.length){ $("histList").textContent = "இதுவரை முயற்சி இல்லை."; return; }
+  let h = '<table class="hist"><tr><th style="width:29%">நாள்</th><th>வகை</th><th style="width:17%">சரி</th><th style="width:21%"></th></tr>';
+  H.slice().reverse().forEach((a, i) => {
+    const idx = H.length - 1 - i;
+    h += '<tr><td>' + new Date(a.end).toLocaleString() + '</td><td>' + esc(a.mode) + '</td><td>' + a.r + '/' + a.order.length + '</td><td><button class="sec" style="padding:4px 10px" onclick="viewAttempt(' + idx + ')">பார்</button></td></tr>';
+  });
+  $("histList").innerHTML = h + '</table>';
+}
+function validUser(){
+  const name = $("inName").value.trim(), mob = $("inMob").value.replace(/\D/g, "");
+  if (name.length < 2){ $("sErr").textContent = "பெயரை உள்ளிடவும்."; return null; }
+  if (!/^[6-9]\d{9}$/.test(mob)){ $("sErr").textContent = "சரியான 10 இலக்கக் கைப்பேசி எண்ணை உள்ளிடவும்."; return null; }
+  $("sErr").textContent = ""; store(KEY_USER, {name, mob}); return {name, mob};
+}
+function startTest(order, mode){
+  const u = load(KEY_USER, null) || validUser(); if (!u) { show("vStart"); return; }
+  S = { name:u.name, mob:u.mob, order, mode, ans:{}, qt:{}, pos:0, start:Date.now(), deadline:Date.now() + order.length * PER_Q_SEC * 1000, done:false };
+  store(KEY_CUR, S); runTest();
+}
+$("btnStart").onclick = () => { if (validUser()) startTest(QS.map((_, i) => i), "முழுத் தேர்வு"); };
+$("btnResume").onclick = () => { S = load(KEY_CUR, null); if (S) runTest(); };
+$("btnDiscard").onclick = () => { localStorage.removeItem(KEY_CUR); initStart(); };
+$("inMob").addEventListener("input", e => { e.target.value = e.target.value.replace(/\D/g, "").slice(0, 10); });
+
+/* ---------- test ---------- */
+function runTest(){
+  show("vTest"); buildPal(); renderQ(); lastTs = Date.now();
+  clearInterval(tick); tick = setInterval(onTick, 500); onTick();
+}
+function accrue(){
+  const now = Date.now(); const dt = (now - lastTs) / 1000; lastTs = now;
+  if (dt > 0 && dt < 5) { const qi = S.order[S.pos]; S.qt[qi] = (S.qt[qi] || 0) + dt; } // ignore long gaps (sleep / background)
+}
+function onTick(){
+  if (!S || S.done) return;
+  accrue();
+  const left = (S.deadline - Date.now()) / 1000;
+  $("tLeft").textContent = fmtLong(left);
+  $("tLeftP").classList.toggle("low", left < 120);
+  $("tQ").textContent = fmt(S.qt[S.order[S.pos]] || 0);
+  store(KEY_CUR, S);
+  if (left <= 0) finish(true);
+}
+document.addEventListener("visibilitychange", () => { if (S && !S.done) { if (document.hidden) { accrue(); store(KEY_CUR, S); } else { lastTs = Date.now(); onTick(); } } });
+window.addEventListener("pagehide", () => { if (S && !S.done) { accrue(); store(KEY_CUR, S); } });
+
+function renderQ(){
+  const qi = S.order[S.pos], q = QS[qi], sel = S.ans[qi];
+  let h = '<div class="qno"><span>வினா ' + (S.pos + 1) + ' / ' + S.order.length + '</span></div>' + qHtml(q);
+  q.o.forEach((o, i) => { h += '<button class="opt' + (sel === i ? ' sel' : '') + '" data-i="' + i + '"><b>(' + L[i] + ')</b><span>' + esc(o) + '</span></button>'; });
+  $("qCard").innerHTML = h;
+  $("qCard").querySelectorAll(".opt").forEach(b => b.onclick = () => { S.ans[qi] = +b.dataset.i; store(KEY_CUR, S); renderQ(); updPal(); });
+  $("tPos").textContent = (S.pos + 1) + " / " + S.order.length;
+  $("bPrev").disabled = S.pos === 0;
+  $("bNext").textContent = S.pos === S.order.length - 1 ? "முடிவு" : "அடுத்த ▶";
+  updPal();
+}
+function go(p){ accrue(); S.pos = Math.max(0, Math.min(S.order.length - 1, p)); store(KEY_CUR, S); renderQ(); window.scrollTo(0, 0); }
+$("bPrev").onclick = () => go(S.pos - 1);
+$("bNext").onclick = () => { if (S.pos === S.order.length - 1) confirmSubmit(); else go(S.pos + 1); };
+$("bClear").onclick = () => { delete S.ans[S.order[S.pos]]; store(KEY_CUR, S); renderQ(); };
+$("bSubmit").onclick = () => confirmSubmit();
+function confirmSubmit(){
+  const un = S.order.length - Object.keys(S.ans).length;
+  $("dlgMsg").textContent = (un ? un + " வினாக்களுக்கு விடையளிக்கவில்லை. " : "") + "தேர்வைச் சமர்ப்பிக்கவா?";
+  $("dlg").classList.remove("hide");
+}
+$("dlgNo").onclick = () => $("dlg").classList.add("hide");
+$("dlgYes").onclick = () => { $("dlg").classList.add("hide"); finish(false); };
+function buildPal(){
+  $("pal").innerHTML = S.order.map((qi, p) => '<button data-p="' + p + '">' + (p + 1) + '</button>').join("");
+  $("pal").querySelectorAll("button").forEach(b => b.onclick = () => go(+b.dataset.p));
+}
+function updPal(){
+  $("pal").querySelectorAll("button").forEach((b, p) => { const qi = S.order[p]; b.className = (S.ans[qi] !== undefined ? "ans" : "") + (p === S.pos ? " cur" : ""); });
+  $("tAns").textContent = "விடையளித்தவை: " + Object.keys(S.ans).length;
+}
+function finish(auto){
+  if (!S || S.done) return;
+  accrue(); clearInterval(tick); $("dlg").classList.add("hide");
+  S.done = true; S.end = Math.min(Date.now(), S.deadline); S.auto = auto;
+  let r = 0, w = 0, u = 0;
+  S.order.forEach(qi => { const a = S.ans[qi]; if (a === undefined) u++; else if (a === QS[qi].a) r++; else w++; });
+  Object.assign(S, {r, w, u});
+  const H = load(KEY_HIST, []); H.push(S); if (H.length > 30) H.shift(); store(KEY_HIST, H);
+  localStorage.removeItem(KEY_CUR);
+  if (auto) alertSoon("நேரம் முடிந்தது! தேர்வு தானாகச் சமர்ப்பிக்கப்பட்டது.");
+  showResult(S);
+}
+function alertSoon(m){ const d = document.createElement("div"); d.className = "card"; d.style.cssText = "position:fixed;top:10px;left:10px;right:10px;z-index:20;background:#fff3c4;text-align:center;font-weight:700"; d.textContent = m; document.body.appendChild(d); setTimeout(() => d.remove(), 4000); }
+
+/* ---------- result ---------- */
+let R = null, filt = "all";
+function viewAttempt(i){ const H = load(KEY_HIST, []); if (H[i]) showResult(H[i]); }
+function showResult(a){
+  R = a; filt = "all";
+  $("rWho").innerHTML = esc(a.name) + " · " + esc(a.mob) + " · " + esc(a.mode) + " · " + new Date(a.end).toLocaleString() + (a.auto ? " · (நேரம் முடிந்து தானாகச் சமர்ப்பிக்கப்பட்டது)" : "");
+  $("rScore").textContent = a.r + " / " + a.order.length;
+  $("rR").textContent = a.r; $("rW").textContent = a.w; $("rU").textContent = a.u;
+  $("rT").textContent = fmtLong((a.end - a.start) / 1000);
+  document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.f === "all"));
+  $("bRetakeWrong").disabled = !a.w; $("bRetakeUn").disabled = !a.u; $("bRetakeAns").disabled = !(a.r + a.w);
+  renderRes(); show("vRes");
+}
+function status(a, qi){ const x = a.ans[qi]; return x === undefined ? "u" : (x === QS[qi].a ? "r" : "w"); }
+function renderRes(){
+  const a = R; const lab = {r:"சரி", w:"தவறு", u:"விடையளிக்கவில்லை"};
+  let h = "", n = 0;
+  a.order.forEach((qi, p) => {
+    const st = status(a, qi); if (filt !== "all" && filt !== st) return; n++;
+    const q = QS[qi];
+    h += '<div class="card"><div class="qno"><span>வினா ' + (p + 1) + '</span><span><span class="tag ' + st + '">' + lab[st] + '</span> <span class="tag" style="background:#eef">நேரம் ' + fmt(a.qt[qi] || 0) + '</span></span></div>' + qHtml(q);
+    q.o.forEach((o, i) => {
+      let c = ""; if (i === q.a) c = " right"; else if (i === a.ans[qi]) c = " wrong";
+      h += '<div class="opt' + c + '"><b>(' + L[i] + ')</b><span>' + esc(o) + (i === q.a ? " ✔" : "") + (i === a.ans[qi] && i !== q.a ? " ✘ (உங்கள் விடை)" : "") + '</span></div>';
+    });
+    h += '<div class="exp"><b>விடை: (' + L[q.a] + ')</b> — ' + esc(q.e) + '</div></div>';
+  });
+  $("rList").innerHTML = filt === "key" ? "" : (n ? h : '<div class="card muted">இப்பிரிவில் வினாக்கள் இல்லை.</div>');
+  $("rKey").innerHTML = (filt === "all" || filt === "key") ? keyHtml() : "";
+}
+function keyHtml(){
+  let h = '<div class="card keycard"><h2 style="margin:0 0 8px;color:var(--pri);font-size:1.1rem">விடைக்குறிப்பு (வினாத்தாள் வரிசைப்படி)</h2><div class="keygrid">';
+  QS.forEach((q, i) => { h += '<div><b>' + (i + 1) + '</b> ' + L[q.a] + '</div>'; });
+  h += '</div></div><div class="card keycard"><h2 style="margin:0 0 8px;color:var(--pri);font-size:1.1rem">விடைகளும் சுருக்க விளக்கங்களும்</h2>';
+  QS.forEach((q, i) => { h += '<div class="kx"><b>' + (i + 1) + '. (' + L[q.a] + ') ' + esc(q.o[q.a]) + '</b> — ' + esc(q.e) + '</div>'; });
+  return h + '</div>';
+}
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { filt = b.dataset.f; document.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x === b)); renderRes(); });
+$("bPdf").onclick = () => { const prev = filt; filt = "all"; renderRes(); setTimeout(() => { window.print(); filt = prev; renderRes(); }, 150); };
+$("bHome").onclick = () => initStart();
+$("bRetakeAll").onclick = () => startTest(QS.map((_, i) => i), "முழுத் தேர்வு (மறுமுயற்சி)");
+$("bRetakeWrong").onclick = () => startTest(R.order.filter(qi => status(R, qi) === "w"), "தவறியவை மட்டும்");
+$("bRetakeUn").onclick = () => startTest(R.order.filter(qi => status(R, qi) === "u"), "விடையளிக்காதவை மட்டும்");
+$("bRetakeAns").onclick = () => startTest(R.order.filter(qi => status(R, qi) !== "u"), "விடையளித்தவை மட்டும்");
+
+/* ---------- boot ---------- */
+(function(){
+  const cur = load(KEY_CUR, null);
+  if (cur && !cur.done && cur.deadline <= Date.now()) { S = cur; lastTs = Date.now(); finish(true); return; }
+  if (cur && !cur.done) { S = cur; runTest(); return; } // auto-resume after refresh / session loss
+  initStart();
+})();
+</script>
+</body>
+</html>
