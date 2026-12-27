@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamil_Unit4_Repeated_Kalaichorkal_50Q_Tough_Test_Tamil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pri:#0b5d4b;--pri2:#e7f3ef;--ok:#1a7f37;--bad:#c62828;--na:#8a6d00;--bg:#f6f7f5;--card:#fff;--ink:#1d2421;--mut:#5d6a65;--bd:#d9dfdc}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Noto Sans Tamil','Latha','Nirmala UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;padding-bottom:56px}
+.wrap{max-width:860px;margin:0 auto;padding:12px}
+h1{font-size:1.25rem;margin:.2rem 0 .4rem;color:var(--pri)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:12px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+label{display:block;font-weight:600;margin:.6rem 0 .2rem}
+input[type=text],input[type=tel]{width:100%;padding:12px;font-size:1rem;border:1px solid var(--bd);border-radius:8px;font-family:inherit}
+button{font-family:inherit;font-size:.95rem;border:0;border-radius:8px;padding:10px 14px;cursor:pointer;background:var(--pri);color:#fff;touch-action:manipulation}
+button.sec{background:#fff;color:var(--pri);border:1px solid var(--pri)}
+button.warn{background:var(--bad)}
+button:disabled{opacity:.45;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.muted{color:var(--mut);font-size:.9rem}
+.err{color:var(--bad);font-size:.9rem;min-height:1.2em}
+.hide{display:none!important}
+/* test header */
+.bar{position:sticky;top:0;z-index:5;background:var(--pri);color:#fff;padding:8px 12px}
+.bar .in{max-width:860px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.pill{background:rgba(255,255,255,.15);border-radius:20px;padding:3px 10px;font-size:.9rem;white-space:nowrap}
+.pill.low{background:#ffcdd2;color:#7f0000;font-weight:700}
+.qno{font-weight:700;color:var(--pri);margin-bottom:6px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.qtext{white-space:pre-line;font-weight:600}
+.lines{margin:.5rem 0;padding-left:.2rem}
+.lines div{margin:.15rem 0}
+table.mt{border-collapse:collapse;width:100%;margin:.5rem 0;font-size:.95rem}
+table.mt th,table.mt td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}
+table.mt th{background:var(--pri2)}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:#fff;color:var(--ink);border:1.5px solid var(--bd);border-radius:10px;padding:11px 12px;margin:8px 0;font-size:1rem;line-height:1.5}
+.opt b{min-width:1.8em;color:var(--pri)}
+.opt.sel{border-color:var(--pri);background:var(--pri2)}
+.opt.right{border-color:var(--ok);background:#e6f4ea}
+.opt.wrong{border-color:var(--bad);background:#fdecea}
+.nav{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap;margin-top:10px}
+.nav button{flex:1;min-width:90px}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px;margin-top:8px}
+.pal button{padding:7px 0;font-size:.85rem;background:#fff;color:var(--ink);border:1px solid var(--bd)}
+.pal button.ans{background:var(--pri);color:#fff;border-color:var(--pri)}
+.pal button.cur{outline:3px solid #f9a825}
+.pal button.r{background:var(--ok);color:#fff}.pal button.w{background:var(--bad);color:#fff}.pal button.u{background:#fff3c4}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.stat{border-radius:10px;padding:10px;text-align:center;background:var(--pri2)}
+.stat{min-width:0}.stat div+div{font-size:.85rem;overflow-wrap:anywhere}.stat .n{font-size:1.5rem;font-weight:700}
+.stat.ok{background:#e6f4ea;color:var(--ok)}.stat.bad{background:#fdecea;color:var(--bad)}.stat.na{background:#fff8e1;color:var(--na)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tabs button{background:#fff;color:var(--pri);border:1px solid var(--pri);padding:7px 12px}
+.tabs button.on{background:var(--pri);color:#fff}
+.tag{font-size:.8rem;border-radius:12px;padding:2px 8px;font-weight:600}
+.tag.r{background:#e6f4ea;color:var(--ok)}.tag.w{background:#fdecea;color:var(--bad)}.tag.u{background:#fff8e1;color:var(--na)}
+.exp{background:#f3f7ff;border-left:4px solid #3f6fd8;padding:8px 10px;border-radius:6px;margin-top:8px;font-size:.93rem}
+.hist{width:100%;table-layout:fixed;overflow-wrap:anywhere;border-collapse:collapse;font-size:.9rem}
+.hist td,.hist th{border-bottom:1px solid var(--bd);padding:6px;text-align:left}
+footer.ft{position:fixed;bottom:0;left:0;right:0;background:#0b3d32;color:#fff;text-align:center;font-size:.85rem;padding:7px 6px;z-index:9}
+.printhead{display:none}
+@media (max-width:520px){body{font-size:15px}.card{padding:12px}.opt{padding:10px}}
+@media print{
+  body{background:#fff;padding:0;font-size:11.5pt}
+  .bar,.noprint,.nav,.pal,.tabs,button{display:none!important}
+  .card{box-shadow:none;border:1px solid #bbb;break-inside:avoid;page-break-inside:avoid;margin:6px 0;padding:8px}
+  .printhead{display:block}
+  footer.ft{position:fixed;bottom:0;background:#fff;color:#000;border-top:1px solid #999;font-size:9pt}
+  .opt{border:1px solid #bbb;padding:4px 8px;margin:4px 0;display:flex}
+  @page{margin:12mm 10mm 16mm}
+}
+.keygrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:4px}
+.keygrid div{border:1px solid var(--bd);border-radius:6px;padding:4px 6px;text-align:center;font-size:.95rem}
+.keygrid b{color:var(--pri);margin-right:4px}
+.kx{padding:6px 0;border-bottom:1px dashed var(--bd);font-size:.95rem}
+.kx b{color:var(--pri)}
+@media print{.keycard{break-inside:auto}.kx{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<!-- START -->
+<div id="vStart" class="wrap">
+  <div class="card">
+    <h1>பொதுத்தமிழ் – அலகு 4: மீண்டும் மீண்டும் வந்த கலைச்சொற்கள் – மாதிரித் தேர்வு</h1>
+    <div class="muted">50 வினாக்கள் · 30 நிமிடங்கள்</div>
+    <ul class="muted" style="padding-left:1.2rem">
+      <li>மொத்த வினாக்கள்: <b id="sTotal"></b> &nbsp;|&nbsp; நேரம்: <b id="sTime"></b> நிமிடங்கள் (ஒரு வினாவுக்கு 0.6 நிமிடம்)</li>
+      <li>நேரம் முடிந்ததும் தேர்வு தானாகச் சமர்ப்பிக்கப்படும்.</li>
+      <li>தவறான விடைக்கு மதிப்பெண் குறைப்பு இல்லை.</li>
+      <li>பக்கம் மீண்டும் ஏற்றப்பட்டாலும் (refresh / இணைப்பு துண்டிப்பு) உங்கள் விடைகள் சேமிக்கப்பட்டிருக்கும்; தொடர்ந்து எழுதலாம்.</li>
+    </ul>
+    <div id="resumeBox" class="card hide" style="background:#fff8e1">
+      <b>முடிக்கப்படாத தேர்வு உள்ளது.</b>
+      <div class="muted" id="resumeInfo"></div>
+      <div class="row" style="margin-top:8px"><button id="btnResume">தொடர்ந்து எழுது</button><button class="sec" id="btnDiscard">புதிதாகத் தொடங்கு</button></div>
+    </div>
+    <label for="inName">பெயர் / Name</label>
+    <input type="text" id="inName" autocomplete="name" maxlength="60">
+    <label for="inMob">கைப்பேசி எண் / Mobile</label>
+    <input type="tel" id="inMob" inputmode="numeric" autocomplete="tel" maxlength="10" placeholder="10 இலக்க எண்">
+    <div class="err" id="sErr"></div>
+    <button id="btnStart" style="width:100%;padding:13px;font-size:1.05rem">தேர்வைத் தொடங்கு</button>
+  </div>
+  <div class="card" id="histCard">
+    <b>முந்தைய முயற்சிகள்</b>
+    <div id="histList" class="muted">இதுவரை முயற்சி இல்லை.</div>
+  </div>
+</div>
+
+<!-- TEST -->
+<div id="vTest" class="hide">
+  <div class="bar"><div class="in">
+    <span class="pill" id="tPos"></span>
+    <span class="pill">இவ்வினா: <b id="tQ">0:00</b></span>
+    <span class="pill" id="tLeftP">மீதி: <b id="tLeft"></b></span>
+    <span class="pill" id="tAns"></span>
+  </div></div>
+  <div class="wrap">
+    <div class="card" id="qCard"></div>
+    <div class="nav">
+      <button class="sec" id="bPrev">◀ முந்தைய</button>
+      <button class="sec" id="bClear">விடையை நீக்கு</button>
+      <button id="bNext">அடுத்த ▶</button>
+    </div>
+    <div class="card">
+      <div class="row" style="justify-content:space-between"><b>வினா அட்டவணை</b><button class="warn" id="bSubmit">சமர்ப்பி</button></div>
+      <div class="pal" id="pal"></div>
+    </div>
+  </div>
+</div>
+
+<!-- RESULT -->
+<div id="vRes" class="wrap hide">
+  <div class="printhead"><h1>பொதுத்தமிழ் – அலகு 4: மீண்டும் மீண்டும் வந்த கலைச்சொற்கள் – மாதிரித் தேர்வு</h1></div>
+  <div class="card">
+    <h1>தேர்வு முடிவு</h1>
+    <div id="rWho" class="muted"></div>
+    <div class="stats" style="margin-top:10px">
+      <div class="stat"><div class="n" id="rScore"></div><div>மதிப்பெண்</div></div>
+      <div class="stat ok"><div class="n" id="rR"></div><div>சரி</div></div>
+      <div class="stat bad"><div class="n" id="rW"></div><div>தவறு</div></div>
+      <div class="stat na"><div class="n" id="rU"></div><div>விடையளிக்காதவை</div></div>
+      <div class="stat"><div class="n" id="rT"></div><div>எடுத்த நேரம்</div></div>
+    </div>
+    <div class="row noprint" style="margin-top:12px">
+      <button id="bPdf">PDF ஆகப் பதிவிறக்கு</button>
+      <button class="sec" id="bRetakeAll">முழுத் தேர்வை மீண்டும் எழுது</button>
+      <button class="sec" id="bRetakeWrong">தவறியவற்றை மட்டும்</button>
+      <button class="sec" id="bRetakeUn">விடையளிக்காதவற்றை மட்டும்</button>
+      <button class="sec" id="bRetakeAns">விடையளித்தவற்றை மட்டும்</button>
+      <button class="sec" id="bHome">முகப்பு</button>
+    </div>
+    <div class="muted noprint" style="margin-top:6px">PDF: திறக்கும் அச்சுச் சாளரத்தில் “Save as PDF” தேர்வு செய்யவும்.</div>
+  </div>
+  <div class="tabs">
+    <button data-f="all" class="on">அனைத்தும்</button>
+    <button data-f="r">சரி</button>
+    <button data-f="w">தவறு</button>
+    <button data-f="u">விடையளிக்காதவை</button>
+    <button data-f="key">விடைக்குறிப்பு &amp; விளக்கம்</button>
+  </div>
+  <div id="rList"></div>
+  <div id="rKey"></div>
+</div>
+
+<div id="dlg" class="hide noprint" style="position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:30;display:flex;align-items:center;justify-content:center;padding:16px">
+  <div class="card" style="max-width:420px;width:100%"><div id="dlgMsg" style="font-weight:600;margin-bottom:12px"></div>
+  <div class="row"><button class="warn" id="dlgYes">சமர்ப்பி</button><button class="sec" id="dlgNo">தேர்வைத் தொடர்</button></div></div>
+</div>
+
+<footer class="ft">ஒளிரும் வனவாசி அகாடமி, சேலம் (செல்:9789521578)</footer>
+
+<script>
+const QS = [{"q": "‘Autonomy’ என்பதன் சரியான கலைச்சொல்லைக் கண்டறிக.", "l": null, "e": "Auto – தன்; தன்னைத் தானே ஆளும் உரிமை – தன்னாட்சி. Monopoly – தனி வல்லாண்மை.", "m": null, "o": ["தனியுரிமை", "தனி வல்லாண்மை", "தன்னார்வம்", "தன்னாட்சி"], "a": 3}, {"q": "தவறான இணையைக் கண்டறிக.", "l": null, "e": "Artifacts – கலைப் படைப்புகள்; கல்வெட்டியல் என்பது Epigraphy.", "m": null, "o": ["Artifacts – கல்வெட்டியல்", "Inscription – பொறிப்பு", "Hero stone – நடுகல்", "Excavation – அகழாய்வு"], "a": 0}, {"q": "பின்வரும் கூற்றுகளை ஆராய்க.", "l": ["1. ‘Intellectual’ என்பதன் கலைச்சொல் அறிவாளர்.", "2. ‘Thesis’ என்பதன் கலைச்சொல் முனைவர் பட்டம்."], "e": "Thesis – ஆய்வேடு; முனைவர் பட்டம் என்பது Doctorate.", "m": null, "o": ["1 மட்டும் சரி", "2 மட்டும் சரி", "1, 2 இரண்டும் சரி", "1, 2 இரண்டும் தவறு"], "a": 0}, {"q": "சட்டக் கலைச்சொற்களில் சரியான இணை எது?", "l": null, "e": "Appeal – மேல்முறையீடு; Summon – அழைப்பாணை; Affidavit – ஆணை உறுதி ஆவணம்.", "m": null, "o": ["Affidavit – அழைப்பாணை", "Appeal – மறு ஆய்வு மனு", "Summon – விசாரணை", "Patent – காப்புரிமை"], "a": 3}, {"q": "பண்பாடு சார்ந்த கலைச்சொற்களில் பொருந்தாத இணை எது?", "l": null, "e": "Rite – சடங்கு; சமயம் என்பது Religion.", "m": null, "o": ["Rite – சமயம்", "Cultural values – பண்பாட்டு விழுமியங்கள்", "Heritage – பாரம்பரியம்", "Emblem – சின்னம்"], "a": 0}, {"q": "அலுவலகக் கலைச்சொற்களைப் பொருத்துக.", "l": null, "e": "Stamp pad – மை பொதி; Rubber stamp – இழுவை முத்திரை; Stapler – கம்பி தைப்புக் கருவி; Folder – மடிப்புத்தாள்.", "m": {"h": ["பட்டியல் I", "பட்டியல் II"], "L": ["(a) Stamp pad", "(b) Rubber stamp", "(c) Folder", "(d) Stapler"], "R": ["1. இழுவை முத்திரை", "2. மடிப்புத்தாள்", "3. கம்பி தைப்புக் கருவி", "4. மை பொதி"]}, "o": ["a-4, b-2, c-1, d-3", "a-1, b-3, c-2, d-4", "a-4, b-1, c-3, d-2", "a-4, b-1, c-2, d-3"], "a": 3}, {"q": "மருத்துவக் கலைச்சொற்களில் சரியான இணை எது?", "l": null, "e": "Herbs – மூலிகை; Side effect – பக்கவிளைவு; Gene – மரபணு.", "m": null, "o": ["Side effect – ஒவ்வாமை", "Herbs – சிறுதானியங்கள்", "Gene – நுண்ணுயிர் முறி", "Biotherapy – உயிர் மருத்துவம்"], "a": 3}, {"q": "வணிகக் கலைச்சொற்களைப் பொருத்துக.", "l": null, "e": "Ledger – பேரேடு; Subsidy – நல்கை; Premium – முனைமம்; Lump sum – திரட்சித் தொகை.", "m": {"h": ["பட்டியல் I", "பட்டியல் II"], "L": ["(a) Subsidy", "(b) Ledger", "(c) Premium", "(d) Lump sum"], "R": ["1. நல்கை", "2. முனைமம்", "3. திரட்சித் தொகை", "4. பேரேடு"]}, "o": ["a-2, b-4, c-1, d-3", "a-4, b-2, c-1, d-3", "a-1, b-4, c-2, d-3", "a-1, b-2, c-4, d-3"], "a": 2}, {"q": "கீழ்க்காணும் இணைகளுள் எத்தனை சரியாகப் பொருந்தியுள்ளன?", "l": ["1. Devotional literature – பக்தி இலக்கியம்", "2. Translation – ஒலிபெயர்ப்பு", "3. Punctuation – நிறுத்தற்குறி", "4. Creator – கலை விமர்சகர்"], "e": "Translation – மொழிபெயர்ப்பு; Creator – படைப்பாளர். எனவே 1, 3 ஆகிய இரண்டும் சரி.", "m": null, "o": ["ஒன்று மட்டும்", "இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும்"], "a": 1}, {"q": "ஊடகக் கலைச்சொற்கள் குறித்த தவறான கூற்று / கூற்றுகள் எவை?", "l": ["1. Journalism – செய்திகளைத் திரட்டி வெளியிடும் இதழியல்.", "2. Magazine – குறித்த கால இடைவெளியில் வெளிவரும் பருவ இதழ்.", "3. Media – திரைப்படக் காட்சிகளைப் பதிவு செய்யும் ஒளிப்பதிவு."], "e": "Media – ஊடகம்; ஒளிப்பதிவு என்பது Cinematography. எனவே 3 மட்டும் தவறு.", "m": null, "o": ["1 மட்டும்", "3 மட்டும்", "1, 2 மட்டும்", "2, 3 மட்டும்"], "a": 1}, {"q": "கீழ்க்காணும் இணைகளுள் எத்தனை சரியாகப் பொருந்தியுள்ளன?", "l": ["1. Conical stone – சலவைக் கல்", "2. Tropical zone – வெப்ப மண்டலம்", "3. Glacier – பள்ளத்தாக்கு", "4. Valley – சமவெளி"], "e": "Conical stone – குமிழிக்கல்; Glacier – பனியாறு; Valley – பள்ளத்தாக்கு. எனவே 2 மட்டும் சரி.", "m": null, "o": ["ஒன்று மட்டும்", "இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும்"], "a": 0}, {"q": "வேளாண்மை, நிலம் சார்ந்த கலைச்சொற்கள் குறித்த சரியான கூற்றுகள் எவை?", "l": ["1. Agronomy – பயிர், மண் பற்றிய உழவியல்.", "2. Saline soil – உப்பு மிகுந்த களர் நிலம்.", "3. Forestry – வனப் பாதுகாவலர்.", "4. Irrigation – பயிருக்கு நீர் பாய்ச்சும் பாசனம்."], "e": "Forestry – வனவியல்; வனப் பாதுகாவலர் என்பது Forest Conservator. எனவே 3 தவறு.", "m": null, "o": ["1, 2, 3 மட்டும்", "1, 2, 4 மட்டும்", "2, 3, 4 மட்டும்", "1, 2, 3, 4 அனைத்தும்"], "a": 1}, {"q": "‘Materialism’ என்பதற்குப் பொருத்தமான கலைச்சொல்:", "l": null, "e": "பொருளே முதன்மை என்னும் கொள்கை – பொருள் முதல் வாதம். Idealism – கருத்து முதல் வாதம்.", "m": null, "o": ["பொருள் முதல் வாதம்", "பகுத்தறிவு வாதம்", "கருத்து முதல் வாதம்", "பொருள் மேலாண்மை"], "a": 0}, {"q": "சரியாகப் பொருந்திய இணை எது?", "l": null, "e": "Missile – ஏவுகணை; Space technology – விண்வெளித் தொழில்நுட்பம்; Nanotechnology – மீநுண் தொழில்நுட்பம்.", "m": null, "o": ["Nanotechnology – உயிரித் தொழில்நுட்பம்", "Satellite – செயற்கைக்கோள்", "Space technology – மீநுண் தொழில்நுட்பம்", "Missile – ஏவு ஊர்தி"], "a": 1}, {"q": "மொழியியல் கலைச்சொற்களைப் பொருத்துக.", "l": null, "e": "Phoneme – ஒலியன்; Morpheme – உருபன்; Phonology – ஒலியியல்; Articulatory phonetics – ஒலிப்பிறப்பியல்.", "m": {"h": ["பட்டியல் I", "பட்டியல் II"], "L": ["(a) Phoneme", "(b) Articulatory phonetics", "(c) Phonology", "(d) Morpheme"], "R": ["1. ஒலியியல்", "2. உருபன்", "3. ஒலியன்", "4. ஒலிப்பிறப்பியல்"]}, "o": ["a-3, b-4, c-1, d-2", "a-1, b-4, c-2, d-3", "a-3, b-1, c-4, d-2", "a-2, b-4, c-1, d-3"], "a": 0}, {"q": "கூற்று, காரணம் – சரியான விடையைத் தேர்க.", "l": ["கூற்று: ‘Honorary Doctorate’ என்பது ‘மதிப்புறு முனைவர்’ எனப்படும்.", "காரணம்: ஆய்வேடு சமர்ப்பித்தவருக்கு மட்டுமே இப்பட்டம் வழங்கப்படும்."], "e": "ஒருவரைச் சிறப்பிக்கத் தரும் பட்டம் இது; ஆய்வேடு தேவையில்லை. எனவே காரணம் தவறு.", "m": null, "o": ["கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது", "கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்கவில்லை", "கூற்று சரி; காரணம் தவறு", "கூற்று தவறு; காரணம் சரி"], "a": 2}, {"q": "சரியான இணையைத் தேர்க.", "l": null, "e": "Server – வழங்கி. Cursor – சுட்டி; Crop – செதுக்கி; Browser – உலாவி.", "m": null, "o": ["Crop – உறை", "Browser – சுட்டி", "Cursor – உலாவி", "Server – வழங்கி"], "a": 3}, {"q": "கலைச்சொற்களில் இடம்பெறும் வேர்ச்சொல்லை அதன் பொருளோடு பொருத்துக.", "l": null, "e": "Actin(o) – கதிர்; Naut – கப்பல்; Fid – நம்பிக்கை; Corp – உடல். (எ.கா. Actinotherapy, Nautical mile, Confidence, Habeas Corpus)", "m": {"h": ["பட்டியல் I", "பட்டியல் II"], "L": ["(a) Naut", "(b) Actin(o)", "(c) Fid", "(d) Corp"], "R": ["1. கதிர்", "2. நம்பிக்கை", "3. உடல்", "4. கப்பல்"]}, "o": ["a-1, b-2, c-4, d-3", "a-2, b-1, c-4, d-3", "a-4, b-1, c-2, d-3", "a-4, b-2, c-1, d-3"], "a": 2}, {"q": "பொருந்தாத இணை எது?", "l": null, "e": "Weather – வானிலை; தட்பவெப்பநிலை என்பது Climate.", "m": null, "o": ["Land breeze – நிலக்காற்று", "Tornado – சூறாவளி", "Weather – தட்பவெப்பநிலை", "Storm – புயல்"], "a": 2}, {"q": "சரியான கலைச்சொல்லோடு பொருத்துக.", "l": null, "e": "Renaissance – மறுமலர்ச்சி; Reform – சீர்திருத்தம்; Revivalism – மீட்டுருவாக்கம்; Transform – உருமாற்றுதல்.", "m": {"h": ["பட்டியல் I", "பட்டியல் II"], "L": ["(a) Revivalism", "(b) Reform", "(c) Renaissance", "(d) Transform"], "R": ["1. சீர்திருத்தம்", "2. மறுமலர்ச்சி", "3. மீட்டுருவாக்கம்", "4. உருமாற்றுதல்"]}, "o": ["a-1, b-3, c-2, d-4", "a-2, b-3, c-1, d-4", "a-4, b-1, c-2, d-3", "a-3, b-1, c-2, d-4"], "a": 3}, {"q": "தவறாகப் பொருந்திய இணை எது?", "l": null, "e": "Ferries – பயணப் படகுகள்; கடற்பயணம் என்பது Voyage.", "m": null, "o": ["Sailor – மாலுமி", "Volunteer – தன்னார்வலர்", "Ferries – கடற்பயணம்", "Territory – நிலப்பகுதி"], "a": 2}, {"q": "‘Equestrian’ என்ற சொல்லுக்கு நேரான தமிழ்ச்சொல் தேர்க.", "l": null, "e": "Equest – குதிரை; எனவே Equestrian – குதிரையேற்றம். Voyage – கடற்பயணம்.", "m": null, "o": ["மலையேற்றம்", "குதிரையேற்றம்", "கடற்பயணம்", "யானையேற்றம்"], "a": 1}, {"q": "மருத்துவக் கலைச்சொற்கள் குறித்த சரியான கூற்றுகள் எவை?", "l": ["1. Allergy – மருந்தால் ஏற்படும் பக்கவிளைவு.", "2. Antibiotic – நோய் தரும் நுண்ணுயிர்களை அழிக்கும் நுண்ணுயிர் முறி.", "3. Transplantation – உறுப்புமாற்று அறுவை சிகிச்சை."], "e": "Allergy – ஒவ்வாமை; மருந்தால் ஏற்படும் எதிர்பாராத விளைவு – Side effect (பக்கவிளைவு). எனவே 1 தவறு.", "m": null, "o": ["1, 2 மட்டும்", "2, 3 மட்டும்", "1, 3 மட்டும்", "1, 2, 3 அனைத்தும்"], "a": 1}, {"q": "‘Homograph’ என்பதற்கு இணையான கலைச்சொல்லைத் தேர்க.", "l": null, "e": "Homo – ஒத்த; Graph – எழுத்து. ஒரே எழுத்து வடிவில் வேறு பொருள் தரும் சொல் – ஒப்பெழுத்து.", "m": null, "o": ["ஒலியெழுத்து", "மெய்யெழுத்து", "சித்திர எழுத்து", "ஒப்பெழுத்து"], "a": 3}, {"q": "மனிதரைக் குறிக்கும் கலைச்சொற்களைப் பொருத்துக.", "l": null, "e": "Artisan – கைவினைஞர்; Veteran – திறனாளர்; Philosopher – மெய்யியலாளர்; Custodian – பொறுப்பாளர்.", "m": {"h": ["பட்டியல் I", "பட்டியல் II"], "L": ["(a) Philosopher", "(b) Artisan", "(c) Custodian", "(d) Veteran"], "R": ["1. பொறுப்பாளர்", "2. மெய்யியலாளர்", "3. திறனாளர்", "4. கைவினைஞர்"]}, "o": ["a-2, b-1, c-4, d-3", "a-2, b-4, c-1, d-3", "a-2, b-3, c-4, d-1", "a-3, b-4, c-1, d-2"], "a": 1}, {"q": "‘Fiction’ என்ற சொல்லுக்கு இணையான தமிழ்ச்சொல் எது?", "l": null, "e": "Fict – புனை; Fiction – புனைவு. Myth – தொன்மம்; Metaphor – உருவகம்.", "m": null, "o": ["மரபு", "தொன்மம்", "புனைவு", "உருவகம்"], "a": 2}, {"q": "பின்வரும் கூற்றுகளை ஆராய்க.", "l": ["1. ‘Cyberspace’ – கணினி வலையமைப்புகளின் மெய்நிகர் உலகமான இணையவெளி.", "2. ‘Space’ – புவியின் வளிமண்டலத்திற்கு அப்பாலுள்ள வான்வெளி."], "e": "Cyberspace – இணையவெளி; Space – வான்வெளி. இரண்டும் சரி.", "m": null, "o": ["1 மட்டும் சரி", "2 மட்டும் சரி", "1, 2 இரண்டும் சரி", "1, 2 இரண்டும் தவறு"], "a": 2}, {"q": "‘Guild’ என்பதன் தமிழ்க் கலைச்சொல்:", "l": null, "e": "Guild – வணிகக்குழு (வணிகர்களின் சங்கம்); Trademark – வணிகக் குறியீடு; Barter – பண்டமாற்று.", "m": null, "o": ["பண்டமாற்று", "நுகர்வோர் மன்றம்", "வணிகக் குறியீடு", "வணிகக்குழு"], "a": 3}, {"q": "பின்வருவனவற்றுள் தவறானவை எவை?", "l": ["1. Dignity – கண்ணியம்", "2. Simplicity – வாய்மை", "3. Patriotism – நாட்டுப்பற்று", "4. Rational – பொருள் முதல் வாதம்"], "e": "Simplicity – எளிமை; Rational – பகுத்தறிவு. எனவே 2, 4 தவறு.", "m": null, "o": ["1, 2 மட்டும்", "1, 3 மட்டும்", "3, 4 மட்டும்", "2, 4 மட்டும்"], "a": 3}, {"q": "‘Whitehall’ என்பதன் பொருளாக அமைவது எது?", "l": null, "e": "Whitehall – இலண்டனில் உள்ள பிரிட்டானிய அரசு அலுவலகங்களைக் குறிக்கும்.", "m": null, "o": ["பிரிட்டானியத் துணைத்தூதரகம்", "பிரிட்டானிய அரசு அலுவலகம்", "பிரிட்டானிய அரச மாளிகை", "பிரிட்டானிய நாடாளுமன்றம்"], "a": 1}, {"q": "கணினி சார்ந்த கலைச்சொற்களில் சரியானவை எவை?", "l": ["1. Font – எழுத்துரு", "2. Search engine – தேடுபொறி", "3. Download – பதிவேற்றம்", "4. App – செயலி", "5. WhatsApp – கீச்சகம்"], "e": "Download – பதிவிறக்கம் (Upload – பதிவேற்றம்); WhatsApp – புலனம் (Twitter – கீச்சகம்). எனவே 3, 5 தவறு.", "m": null, "o": ["1, 2, 4 மட்டும்", "1, 3, 5 மட்டும்", "2, 3, 4 மட்டும்", "1, 2, 4, 5 மட்டும்"], "a": 0}, {"q": "‘Aesthetics’ என்பதன் கலைச்சொல்லாக அமைவது எது?", "l": null, "e": "Aesthetics – அழகியல் / முருகியல் (முருகு – அழகு). Symbolism – குறியீட்டியல்; Philosophy – மெய்யியல்; Linguistics – மொழியியல்.", "m": null, "o": ["முருகியல்", "மொழியியல்", "குறியீட்டியல்", "மெய்யியல்"], "a": 0}, {"q": "கலை, பண்பாடு சார்ந்த கலைச்சொற்களில் சரியானவை எவை?", "l": ["1. Embossed sculpture – புடைப்புச் சிற்பம்", "2. Basketry – கூடைமுடைதல்", "3. Knitting – பின்னுதல்", "4. Cultural Academy – பண்பாட்டு எல்லை", "5. Myth – தொன்மம்"], "e": "Cultural Academy – பண்பாட்டுக் கழகம்; பண்பாட்டு எல்லை என்பது Cultural boundaries. எனவே 4 தவறு.", "m": null, "o": ["1, 2, 3, 4 மட்டும்", "2, 3, 4, 5 மட்டும்", "1, 3, 4, 5 மட்டும்", "1, 2, 3, 5 மட்டும்"], "a": 3}, {"q": "கூற்று, காரணம் – சரியான விடையைத் தேர்க.", "l": ["கூற்று: ‘Escalator’ என்பதன் கலைச்சொல் ‘மின்தூக்கி’.", "காரணம்: Escalator என்பது ஆட்களைச் செங்குத்தாக ஏற்றி இறக்கும் பெட்டி."], "e": "Escalator – மின்படிக்கட்டு (தானே நகரும் படிக்கட்டு). மின்தூக்கி என்பது Lift. இரண்டும் தவறு.", "m": null, "o": ["கூற்று, காரணம் இரண்டும் சரி", "கூற்று சரி; காரணம் தவறு", "கூற்று தவறு; காரணம் சரி", "கூற்று, காரணம் இரண்டும் தவறு"], "a": 3}, {"q": "தொல்லியல் சார்ந்த கலைச்சொற்களைப் பொருத்துக.", "l": null, "e": "Epigraphy – கல்வெட்டியல்; Epigraph – கல்வெட்டு; Pictograph – சித்திர எழுத்து; Manuscript – கையெழுத்துப்படி.", "m": {"h": ["பட்டியல் I", "பட்டியல் II"], "L": ["(a) Pictograph", "(b) Epigraphy", "(c) Epigraph", "(d) Manuscript"], "R": ["1. கையெழுத்துப்படி", "2. சித்திர எழுத்து", "3. கல்வெட்டியல்", "4. கல்வெட்டு"]}, "o": ["a-2, b-3, c-1, d-4", "a-2, b-3, c-4, d-1", "a-1, b-2, c-4, d-3", "a-3, b-2, c-4, d-1"], "a": 1}, {"q": "‘குடைவரைக் கோயில்’ என்பதற்கு நிகரான ஆங்கிலச் சொல் எது?", "l": null, "e": "Cave Temple – குடைவரைக் கோயில்; Hero Stone – நடுகல்; Embossed Sculpture – புடைப்புச் சிற்பம்; Conical Stone – குமிழிக்கல்.", "m": null, "o": ["Conical Stone", "Embossed Sculpture", "Cave Temple", "Hero Stone"], "a": 2}, {"q": "கூற்று, காரணம் – சரியான விடையைத் தேர்க.", "l": ["கூற்று: ‘Launch vehicle’ என்பது தமிழில் ‘ஏவுகணை’ எனப்படும்.", "காரணம்: செயற்கைக்கோளை விண்ணில் சேர்க்கும் ஊர்தியே Launch vehicle."], "e": "Launch vehicle – ஏவு ஊர்தி; ஏவுகணை என்பது Missile. காரணம் சரி.", "m": null, "o": ["கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது", "கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்கவில்லை", "கூற்று சரி; காரணம் தவறு", "கூற்று தவறு; காரணம் சரி"], "a": 3}, {"q": "சரியான கூற்றுகளைத் தேர்க.", "l": ["1. Linguistics – மொழியை அறிவியல் முறையில் ஆராயும் மொழியியல்.", "2. Terminology – ஒரு துறைக்கே உரிய கலைச்சொல்.", "3. Monolingual – பல மொழிகளைப் பயன்படுத்துவது."], "e": "Mono – ஒன்று; Monolingual – ஒரு மொழி மட்டும் பயன்படுத்துவது. எனவே 3 தவறு.", "m": null, "o": ["1, 2 மட்டும்", "2, 3 மட்டும்", "1, 3 மட்டும்", "1, 2, 3 அனைத்தும்"], "a": 0}, {"q": "கலைச்சொல்லின் பொருளறிந்து பொருத்துக.", "l": null, "e": "Orthography – எழுத்திலக்கணம்; Prosody – யாப்பிலக்கணம்; Lexicography – அகராதியியல்; Lexicon – பேரகராதி.", "m": {"h": ["பட்டியல் I", "பட்டியல் II"], "L": ["(a) Prosody", "(b) Lexicon", "(c) Lexicography", "(d) Orthography"], "R": ["1. பேரகராதி", "2. அகராதியியல்", "3. எழுத்திலக்கணம்", "4. யாப்பிலக்கணம்"]}, "o": ["a-2, b-1, c-4, d-3", "a-1, b-2, c-4, d-3", "a-4, b-1, c-2, d-3", "a-4, b-2, c-1, d-3"], "a": 2}, {"q": "இலக்கிய வகைகளில் சரியான இணை எது?", "l": null, "e": "Regional – வட்டார இலக்கியம்; Classical – செவ்விலக்கியம்; Folk – நாட்டுப்புற இலக்கியம்.", "m": null, "o": ["Classical literature – நவீன இலக்கியம்", "Epic literature – காப்பிய இலக்கியம்", "Folk literature – வட்டார இலக்கியம்", "Regional literature – நாட்டுப்புற இலக்கியம்"], "a": 1}, {"q": "கதிர்கள் குறித்த சரியான கூற்றுகள் எவை?", "l": ["1. Infrared rays – சிவப்பு நிறத்திற்கு அப்பால் உள்ள, கண்ணுக்குப் புலப்படாத கதிர்கள்.", "2. Ultraviolet rays – அக ஊதாக் கதிர்கள் எனப்படும்.", "3. Cosmic rays – விண்வெளியிலிருந்து வரும் உயர் ஆற்றல் கதிர்கள்."], "e": "Ultraviolet rays – புற ஊதாக் கதிர்கள் (Ultra – புறம்). எனவே 2 தவறு.", "m": null, "o": ["1, 2 மட்டும்", "2, 3 மட்டும்", "1, 3 மட்டும்", "1, 2, 3 அனைத்தும்"], "a": 2}, {"q": "அரசு, நிர்வாகக் கலைச்சொற்களைப் பொருத்துக.", "l": null, "e": "Consulate – துணைத்தூதரகம்; Treasury – கருவூலம்; Cabinet – அமைச்சரவை; Constitution – அரசியலமைப்பு.", "m": {"h": ["பட்டியல் I", "பட்டியல் II"], "L": ["(a) Consulate", "(b) Cabinet", "(c) Treasury", "(d) Constitution"], "R": ["1. அமைச்சரவை", "2. கருவூலம்", "3. துணைத்தூதரகம்", "4. அரசியலமைப்பு"]}, "o": ["a-3, b-1, c-2, d-4", "a-3, b-4, c-1, d-2", "a-3, b-1, c-4, d-2", "a-4, b-1, c-2, d-3"], "a": 0}, {"q": "மொழியியலில் ‘Combination’ என்னும் சொல்லுக்குரிய கலைச்சொல் எது?", "l": null, "e": "இரு சொற்கள் ஒன்றோடொன்று சேர்தல் – புணர்ச்சி. Morpheme – உருபன்; Sentence – சொற்றொடர்; Phoneme – ஒலியன்.", "m": null, "o": ["சொற்றொடர்", "புணர்ச்சி", "ஒலியன்", "உருபன்"], "a": 1}, {"q": "கூற்று, காரணம் – சரியான விடையைத் தேர்க.", "l": ["கூற்று: ‘Prescription’ என்னும் சொல்லுக்கு ‘நீடுநுபோகம்’, ‘மருந்துச்சீட்டு’ என இரு கலைச்சொற்கள் உள்ளன.", "காரணம்: ஒரே ஆங்கிலச் சொல் சட்டம், மருத்துவம் எனத் துறைக்கேற்ப வேறு பொருள் தருகிறது."], "e": "சட்டத்தில் நீடுநுபோகம்; மருத்துவத்தில் மருந்துச்சீட்டு. துறை வேறுபாடே இரு சொற்களுக்குக் காரணம்.", "m": null, "o": ["கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது", "கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்கவில்லை", "கூற்று சரி; காரணம் தவறு", "கூற்று தவறு; காரணம் சரி"], "a": 0}, {"q": "‘Passenger Name Record’ – சரியான கலைச்சொல்லைத் தேர்க.", "l": null, "e": "Passenger – பயணியர்; Name – பெயர்; Record – பதிவு. பயணியின் முன்பதிவு விவரப் பதிவு.", "m": null, "o": ["பயணச் சீட்டுப் பதிவு", "பயணியர் ஆவணப் பட்டியல்", "பயணியர் பெயர்ப்பதிவு", "பயணியர் வருகைப் பதிவு"], "a": 2}, {"q": "கீழ்க்காணும் இணைகளுள் எத்தனை சரியாகப் பொருந்தியுள்ளன?", "l": ["1. Globalisation – உலகமயமாக்கல்", "2. Commodity – பண்டம்", "3. Trademark – வணிகச் சங்கம்", "4. Adulteration – கலப்படம்"], "e": "Trademark – வணிகக் குறியீடு. மற்ற மூன்றும் சரி.", "m": null, "o": ["ஒன்று மட்டும்", "இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும்"], "a": 2}, {"q": "வணிகக் கலைச்சொற்களில் தவறான இணை எது?", "l": null, "e": "Credit card – கடன் அட்டை; பற்று அட்டை என்பது Debit card.", "m": null, "o": ["Credit card – பற்று அட்டை", "Auditor – தணிக்கையாளர்", "Demand draft – வரைவோலை", "E-commerce – மின்னணு வணிகம்"], "a": 0}, {"q": "பண்புகளைக் குறிக்கும் கலைச்சொற்களைப் பொருத்துக.", "l": null, "e": "Sincerity – வாய்மை; Reciprocity – ஒப்புரவு நெறி; Charity – ஈகை; Courtesy – நற்பண்பு.", "m": {"h": ["பட்டியல் I", "பட்டியல் II"], "L": ["(a) Reciprocity", "(b) Charity", "(c) Courtesy", "(d) Sincerity"], "R": ["1. ஈகை", "2. நற்பண்பு", "3. வாய்மை", "4. ஒப்புரவு நெறி"]}, "o": ["a-4, b-3, c-2, d-1", "a-4, b-1, c-2, d-3", "a-4, b-1, c-3, d-2", "a-2, b-1, c-3, d-4"], "a": 1}, {"q": "கூற்று, காரணம் – சரியான விடையைத் தேர்க.", "l": ["கூற்று: ‘Barter’ என்பது ‘பண்டமாற்று’ எனப்படும்.", "காரணம்: திரும்பப் பெற முடியாத கடன் ‘வாராக் கடன்’ (Bad debt) எனப்படும்."], "e": "இரண்டும் சரி; ஆனால் பணமின்றிப் பொருளுக்குப் பொருள் மாற்றுவதே Barter என்பதால் காரணம் கூற்றை விளக்கவில்லை.", "m": null, "o": ["கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது", "கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்கவில்லை", "கூற்று சரி; காரணம் தவறு", "கூற்று தவறு; காரணம் சரி"], "a": 1}, {"q": "‘உவமையும் பொருளும் ஒன்றெனக் கூறுதல்’ – இதனைக் குறிக்கும் ஆங்கிலச் சொல் எது?", "l": null, "e": "Metaphor – உருவகம். Simile – உவமை; Symbolism – குறியீட்டியல்; Fiction – புனைவு.", "m": null, "o": ["Metaphor", "Simile", "Symbolism", "Fiction"], "a": 0}];
+const TEST_ID = "Tamil_Unit4_Repeated_Kalaichorkal_50Q_Tough_Test_Tamil";
+const PER_Q_SEC = 36; // 0.6 minute
+const L = ["A","B","C","D"];
+const KEY_CUR = TEST_ID + ":current", KEY_HIST = TEST_ID + ":history", KEY_USER = TEST_ID + ":user";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function store(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+function load(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
+function fmt(sec){ sec = Math.max(0, Math.round(sec)); const m = Math.floor(sec/60), s = sec%60; return m + ":" + String(s).padStart(2,"0"); }
+function fmtLong(sec){ sec = Math.max(0, Math.round(sec)); const h = Math.floor(sec/3600), m = Math.floor(sec%3600/60), s = sec%60; return (h? h+":"+String(m).padStart(2,"0") : m) + ":" + String(s).padStart(2,"0"); }
+
+let S = null, tick = null, lastTs = 0;
+
+function show(v){ ["vStart","vTest","vRes"].forEach(x => $(x).classList.toggle("hide", x !== v)); window.scrollTo(0,0); }
+
+function qHtml(q){
+  let h = '<div class="qtext">' + esc(q.q) + '</div>';
+  if (q.l) h += '<div class="lines">' + q.l.map(x => '<div>' + esc(x) + '</div>').join("") + '</div>';
+  if (q.m) {
+    h += '<table class="mt"><tr><th>' + esc(q.m.h[0]) + '</th><th>' + esc(q.m.h[1]) + '</th></tr>';
+    for (let i = 0; i < 4; i++) h += '<tr><td>' + esc(q.m.L[i]) + '</td><td>' + esc(q.m.R[i]) + '</td></tr>';
+    h += '</table>';
+  }
+  return h;
+}
+
+/* ---------- start screen ---------- */
+function initStart(){
+  $("sTotal").textContent = QS.length;
+  $("sTime").textContent = (QS.length * PER_Q_SEC / 60).toFixed(0);
+  const u = load(KEY_USER, null);
+  if (u){ $("inName").value = u.name || ""; $("inMob").value = u.mob || ""; }
+  const cur = load(KEY_CUR, null);
+  if (cur && !cur.done){
+    $("resumeBox").classList.remove("hide");
+    const left = Math.max(0, (cur.deadline - Date.now())/1000);
+    $("resumeInfo").textContent = cur.name + " · " + cur.order.length + " வினாக்கள் · " + Object.keys(cur.ans).length + " விடையளிக்கப்பட்டவை · மீதி நேரம் " + fmtLong(left);
+  } else $("resumeBox").classList.add("hide");
+  renderHist();
+  show("vStart");
+}
+function renderHist(){
+  const H = load(KEY_HIST, []);
+  if (!H.length){ $("histList").textContent = "இதுவரை முயற்சி இல்லை."; return; }
+  let h = '<table class="hist"><tr><th style="width:29%">நாள்</th><th>வகை</th><th style="width:17%">சரி</th><th style="width:21%"></th></tr>';
+  H.slice().reverse().forEach((a, i) => {
+    const idx = H.length - 1 - i;
+    h += '<tr><td>' + new Date(a.end).toLocaleString() + '</td><td>' + esc(a.mode) + '</td><td>' + a.r + '/' + a.order.length + '</td><td><button class="sec" style="padding:4px 10px" onclick="viewAttempt(' + idx + ')">பார்</button></td></tr>';
+  });
+  $("histList").innerHTML = h + '</table>';
+}
+function validUser(){
+  const name = $("inName").value.trim(), mob = $("inMob").value.replace(/\D/g, "");
+  if (name.length < 2){ $("sErr").textContent = "பெயரை உள்ளிடவும்."; return null; }
+  if (!/^[6-9]\d{9}$/.test(mob)){ $("sErr").textContent = "சரியான 10 இலக்கக் கைப்பேசி எண்ணை உள்ளிடவும்."; return null; }
+  $("sErr").textContent = ""; store(KEY_USER, {name, mob}); return {name, mob};
+}
+function startTest(order, mode){
+  const u = load(KEY_USER, null) || validUser(); if (!u) { show("vStart"); return; }
+  S = { name:u.name, mob:u.mob, order, mode, ans:{}, qt:{}, pos:0, start:Date.now(), deadline:Date.now() + order.length * PER_Q_SEC * 1000, done:false };
+  store(KEY_CUR, S); runTest();
+}
+$("btnStart").onclick = () => { if (validUser()) startTest(QS.map((_, i) => i), "முழுத் தேர்வு"); };
+$("btnResume").onclick = () => { S = load(KEY_CUR, null); if (S) runTest(); };
+$("btnDiscard").onclick = () => { localStorage.removeItem(KEY_CUR); initStart(); };
+$("inMob").addEventListener("input", e => { e.target.value = e.target.value.replace(/\D/g, "").slice(0, 10); });
+
+/* ---------- test ---------- */
+function runTest(){
+  show("vTest"); buildPal(); renderQ(); lastTs = Date.now();
+  clearInterval(tick); tick = setInterval(onTick, 500); onTick();
+}
+function accrue(){
+  const now = Date.now(); const dt = (now - lastTs) / 1000; lastTs = now;
+  if (dt > 0 && dt < 5) { const qi = S.order[S.pos]; S.qt[qi] = (S.qt[qi] || 0) + dt; } // ignore long gaps (sleep / background)
+}
+function onTick(){
+  if (!S || S.done) return;
+  accrue();
+  const left = (S.deadline - Date.now()) / 1000;
+  $("tLeft").textContent = fmtLong(left);
+  $("tLeftP").classList.toggle("low", left < 120);
+  $("tQ").textContent = fmt(S.qt[S.order[S.pos]] || 0);
+  store(KEY_CUR, S);
+  if (left <= 0) finish(true);
+}
+document.addEventListener("visibilitychange", () => { if (S && !S.done) { if (document.hidden) { accrue(); store(KEY_CUR, S); } else { lastTs = Date.now(); onTick(); } } });
+window.addEventListener("pagehide", () => { if (S && !S.done) { accrue(); store(KEY_CUR, S); } });
+
+function renderQ(){
+  const qi = S.order[S.pos], q = QS[qi], sel = S.ans[qi];
+  let h = '<div class="qno"><span>வினா ' + (S.pos + 1) + ' / ' + S.order.length + '</span></div>' + qHtml(q);
+  q.o.forEach((o, i) => { h += '<button class="opt' + (sel === i ? ' sel' : '') + '" data-i="' + i + '"><b>(' + L[i] + ')</b><span>' + esc(o) + '</span></button>'; });
+  $("qCard").innerHTML = h;
+  $("qCard").querySelectorAll(".opt").forEach(b => b.onclick = () => { S.ans[qi] = +b.dataset.i; store(KEY_CUR, S); renderQ(); updPal(); });
+  $("tPos").textContent = (S.pos + 1) + " / " + S.order.length;
+  $("bPrev").disabled = S.pos === 0;
+  $("bNext").textContent = S.pos === S.order.length - 1 ? "முடிவு" : "அடுத்த ▶";
+  updPal();
+}
+function go(p){ accrue(); S.pos = Math.max(0, Math.min(S.order.length - 1, p)); store(KEY_CUR, S); renderQ(); window.scrollTo(0, 0); }
+$("bPrev").onclick = () => go(S.pos - 1);
+$("bNext").onclick = () => { if (S.pos === S.order.length - 1) confirmSubmit(); else go(S.pos + 1); };
+$("bClear").onclick = () => { delete S.ans[S.order[S.pos]]; store(KEY_CUR, S); renderQ(); };
+$("bSubmit").onclick = () => confirmSubmit();
+function confirmSubmit(){
+  const un = S.order.length - Object.keys(S.ans).length;
+  $("dlgMsg").textContent = (un ? un + " வினாக்களுக்கு விடையளிக்கவில்லை. " : "") + "தேர்வைச் சமர்ப்பிக்கவா?";
+  $("dlg").classList.remove("hide");
+}
+$("dlgNo").onclick = () => $("dlg").classList.add("hide");
+$("dlgYes").onclick = () => { $("dlg").classList.add("hide"); finish(false); };
+function buildPal(){
+  $("pal").innerHTML = S.order.map((qi, p) => '<button data-p="' + p + '">' + (p + 1) + '</button>').join("");
+  $("pal").querySelectorAll("button").forEach(b => b.onclick = () => go(+b.dataset.p));
+}
+function updPal(){
+  $("pal").querySelectorAll("button").forEach((b, p) => { const qi = S.order[p]; b.className = (S.ans[qi] !== undefined ? "ans" : "") + (p === S.pos ? " cur" : ""); });
+  $("tAns").textContent = "விடையளித்தவை: " + Object.keys(S.ans).length;
+}
+function finish(auto){
+  if (!S || S.done) return;
+  accrue(); clearInterval(tick); $("dlg").classList.add("hide");
+  S.done = true; S.end = Math.min(Date.now(), S.deadline); S.auto = auto;
+  let r = 0, w = 0, u = 0;
+  S.order.forEach(qi => { const a = S.ans[qi]; if (a === undefined) u++; else if (a === QS[qi].a) r++; else w++; });
+  Object.assign(S, {r, w, u});
+  const H = load(KEY_HIST, []); H.push(S); if (H.length > 30) H.shift(); store(KEY_HIST, H);
+  localStorage.removeItem(KEY_CUR);
+  if (auto) alertSoon("நேரம் முடிந்தது! தேர்வு தானாகச் சமர்ப்பிக்கப்பட்டது.");
+  showResult(S);
+}
+function alertSoon(m){ const d = document.createElement("div"); d.className = "card"; d.style.cssText = "position:fixed;top:10px;left:10px;right:10px;z-index:20;background:#fff3c4;text-align:center;font-weight:700"; d.textContent = m; document.body.appendChild(d); setTimeout(() => d.remove(), 4000); }
+
+/* ---------- result ---------- */
+let R = null, filt = "all";
+function viewAttempt(i){ const H = load(KEY_HIST, []); if (H[i]) showResult(H[i]); }
+function showResult(a){
+  R = a; filt = "all";
+  $("rWho").innerHTML = esc(a.name) + " · " + esc(a.mob) + " · " + esc(a.mode) + " · " + new Date(a.end).toLocaleString() + (a.auto ? " · (நேரம் முடிந்து தானாகச் சமர்ப்பிக்கப்பட்டது)" : "");
+  $("rScore").textContent = a.r + " / " + a.order.length;
+  $("rR").textContent = a.r; $("rW").textContent = a.w; $("rU").textContent = a.u;
+  $("rT").textContent = fmtLong((a.end - a.start) / 1000);
+  document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.f === "all"));
+  $("bRetakeWrong").disabled = !a.w; $("bRetakeUn").disabled = !a.u; $("bRetakeAns").disabled = !(a.r + a.w);
+  renderRes(); show("vRes");
+}
+function status(a, qi){ const x = a.ans[qi]; return x === undefined ? "u" : (x === QS[qi].a ? "r" : "w"); }
+function renderRes(){
+  const a = R; const lab = {r:"சரி", w:"தவறு", u:"விடையளிக்கவில்லை"};
+  let h = "", n = 0;
+  a.order.forEach((qi, p) => {
+    const st = status(a, qi); if (filt !== "all" && filt !== st) return; n++;
+    const q = QS[qi];
+    h += '<div class="card"><div class="qno"><span>வினா ' + (p + 1) + '</span><span><span class="tag ' + st + '">' + lab[st] + '</span> <span class="tag" style="background:#eef">நேரம் ' + fmt(a.qt[qi] || 0) + '</span></span></div>' + qHtml(q);
+    q.o.forEach((o, i) => {
+      let c = ""; if (i === q.a) c = " right"; else if (i === a.ans[qi]) c = " wrong";
+      h += '<div class="opt' + c + '"><b>(' + L[i] + ')</b><span>' + esc(o) + (i === q.a ? " ✔" : "") + (i === a.ans[qi] && i !== q.a ? " ✘ (உங்கள் விடை)" : "") + '</span></div>';
+    });
+    h += '<div class="exp"><b>விடை: (' + L[q.a] + ')</b> — ' + esc(q.e) + '</div></div>';
+  });
+  $("rList").innerHTML = filt === "key" ? "" : (n ? h : '<div class="card muted">இப்பிரிவில் வினாக்கள் இல்லை.</div>');
+  $("rKey").innerHTML = (filt === "all" || filt === "key") ? keyHtml() : "";
+}
+function keyHtml(){
+  let h = '<div class="card keycard"><h2 style="margin:0 0 8px;color:var(--pri);font-size:1.1rem">விடைக்குறிப்பு (வினாத்தாள் வரிசைப்படி)</h2><div class="keygrid">';
+  QS.forEach((q, i) => { h += '<div><b>' + (i + 1) + '</b> ' + L[q.a] + '</div>'; });
+  h += '</div></div><div class="card keycard"><h2 style="margin:0 0 8px;color:var(--pri);font-size:1.1rem">விடைகளும் சுருக்க விளக்கங்களும்</h2>';
+  QS.forEach((q, i) => { h += '<div class="kx"><b>' + (i + 1) + '. (' + L[q.a] + ') ' + esc(q.o[q.a]) + '</b> — ' + esc(q.e) + '</div>'; });
+  return h + '</div>';
+}
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { filt = b.dataset.f; document.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x === b)); renderRes(); });
+$("bPdf").onclick = () => { const prev = filt; filt = "all"; renderRes(); setTimeout(() => { window.print(); filt = prev; renderRes(); }, 150); };
+$("bHome").onclick = () => initStart();
+$("bRetakeAll").onclick = () => startTest(QS.map((_, i) => i), "முழுத் தேர்வு (மறுமுயற்சி)");
+$("bRetakeWrong").onclick = () => startTest(R.order.filter(qi => status(R, qi) === "w"), "தவறியவை மட்டும்");
+$("bRetakeUn").onclick = () => startTest(R.order.filter(qi => status(R, qi) === "u"), "விடையளிக்காதவை மட்டும்");
+$("bRetakeAns").onclick = () => startTest(R.order.filter(qi => status(R, qi) !== "u"), "விடையளித்தவை மட்டும்");
+
+/* ---------- boot ---------- */
+(function(){
+  const cur = load(KEY_CUR, null);
+  if (cur && !cur.done && cur.deadline <= Date.now()) { S = cur; lastTs = Date.now(); finish(true); return; }
+  if (cur && !cur.done) { S = cur; runTest(); return; } // auto-resume after refresh / session loss
+  initStart();
+})();
+</script>
+</body>
+</html>
